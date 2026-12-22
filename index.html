@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fate — فال تاروت، لنورماند، ای‌چینگ، لیتومانسی و رونزهای الدر فوتارک</title>
-<meta name="description" content="فال تاروت، لنورماند، ای‌چینگ، فال مو، لیتومانسی (شانزده سنگِ هرمسی) و رونزهای الدر فوتارک با رندوم واقعی (کوانتومی، اتمسفری، آفلاین) — با راهنمای زمان‌بندی سنت‌ها">
+<title>Fate — فال تاروت، لنورماند، ای‌چینگ، لیتومانسی، رونز و تفأل شاعرانهٔ حافظ و مولانا</title>
+<meta name="description" content="فال تاروت، لنورماند، ای‌چینگ، فال مو، لیتومانسی (شانزده سنگِ هرمسی)، رونزهای الدر فوتارک و تفأل شاعرانهٔ گنجور (حافظ، مولانا، سعدی، خیام) با رندوم واقعاً واقعی (کوانتومی، اتمسفری، آفلاین) — با راهنمای زمان‌بندی سنت‌ها">
 <link rel="manifest" href="./manifest.json">
 <meta name="theme-color" content="#17112a">
 <meta name="mobile-web-app-capable" content="yes">
@@ -486,6 +486,84 @@
   .mo-omen.g-mid{border-color:rgba(250,204,21,0.4)} .mo-omen.g-mid .mo-omen-grade{color:#facc15}
   .mo-omen.g-dual{border-color:rgba(251,146,60,0.5)} .mo-omen.g-dual .mo-omen-grade{color:#fb923c}
   .mo-omen.g-bad{border-color:rgba(248,113,113,0.5);box-shadow:0 0 22px rgba(248,113,113,0.12)} .mo-omen.g-bad .mo-omen-grade{color:#f87171}
+
+/* ===== تفأل شاعرانه — چیدمان اشعار ===== */
+#results.res-poem{background:radial-gradient(120% 90% at 50% -12%, #2a1c33 0%, #1b1124 55%, #100a18 100%);border:1px solid rgba(246,214,124,.38);border-radius:18px;padding:14px}
+#results.res-poem.res-hafez{background:linear-gradient(rgba(28,13,34,.66),rgba(17,10,26,.82)),url('assets/art/poem-hafez.jpg') center/cover no-repeat;border:1px solid rgba(246,214,124,.42);border-radius:18px;padding:14px}
+#results.res-poem.res-moulavi{background:linear-gradient(rgba(10,26,38,.64),rgba(8,14,25,.82)),url('assets/art/poem-molavi.jpg') center/cover no-repeat;border:1px solid rgba(125,211,252,.34);border-radius:18px;padding:14px}
+#results.res-poem.res-saadi{background:linear-gradient(rgba(11,30,22,.68),rgba(9,20,15,.84)),url('assets/art/poem-saadi.jpg') center/cover no-repeat;border:1px solid rgba(110,231,183,.34);border-radius:18px;padding:14px}
+#results.res-poem.res-khayyam{background:linear-gradient(rgba(9,14,38,.58),rgba(7,10,25,.78)),url('assets/art/poem-khayyam.jpg') center/cover no-repeat;border:1px solid rgba(165,180,252,.36);border-radius:18px;padding:14px}
+#results.res-poem.res-hashtkhan{background:linear-gradient(rgba(31,13,38,.64),rgba(18,9,27,.82)),url('assets/art/poem-hashtkhan.jpg') center/cover no-repeat;border:1px solid rgba(216,180,254,.38);border-radius:18px;padding:14px}
+#results.res-hafez .poem-unit,#results.res-moulavi .poem-unit,#results.res-saadi .poem-unit,#results.res-khayyam .poem-unit,#results.res-hashtkhan .poem-body{text-shadow:0 1px 3px rgba(0,0,0,.9)}
+.poem-unit{background:rgba(20,14,29,.56);border-color:rgba(246,214,124,.34);box-shadow:0 12px 34px rgba(0,0,0,.28);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px)}
+#results.res-hafez .poem-mast,#results.res-moulavi .poem-mast,#results.res-saadi .poem-mast,#results.res-khayyam .poem-mast,#results.res-hashtkhan .poem-mast,#results.res-hafez .poem-foot,#results.res-moulavi .poem-foot,#results.res-saadi .poem-foot,#results.res-khayyam .poem-foot,#results.res-hashtkhan .poem-foot{background:rgba(15,10,23,.38);border-radius:12px;text-shadow:0 1px 3px rgba(0,0,0,.75)}
+.poem-mast{text-align:center;padding:10px 8px 12px;border-bottom:1px solid rgba(246,214,124,.28);margin-bottom:12px}
+.poem-mast .pm-brand{font-size:10.5px;color:#e9c96a;letter-spacing:6px;font-weight:800}
+.poem-mast .pm-title{font-size:23px;font-weight:900;margin-top:2px;background:linear-gradient(120deg,#fde68a,#c9a227,#fde68a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.poem-mast .pm-sub{font-size:11px;color:#c7c2e8;margin-top:3px;line-height:1.9}
+.poem-mast .pm-rule{width:190px;height:2px;margin:8px auto 0;background:linear-gradient(90deg,transparent,#c9a227,transparent)}
+.poem-unit{background:rgba(255,244,214,.05);border:1px solid rgba(246,214,124,.30);border-radius:16px;padding:12px 14px;margin:0 0 12px;position:relative;overflow:hidden}
+.poem-unit::before{content:'';position:absolute;top:0;right:0;left:0;height:3px;background:linear-gradient(90deg,transparent,rgba(246,214,124,.55),transparent)}
+.poem-unit-head{display:flex;align-items:center;gap:10px;margin-bottom:8px;border-bottom:1px dashed rgba(246,214,124,.25);padding-bottom:8px}
+.poem-no{flex:0 0 auto;min-width:46px;height:46px;border-radius:12px;border:1px solid rgba(246,214,124,.5);color:#ffd97a;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10px;line-height:1.35;text-align:center;padding:2px 6px;background:rgba(201,162,39,.09)}
+.poem-no b{font-size:14px}
+.poem-ut{min-width:0;flex:1}
+.poem-src{font-size:10.5px;color:#c4b5fd;letter-spacing:.2px}
+.poem-title{font-size:14.5px;font-weight:800;color:#fde68a;line-height:1.7;margin-top:1px}
+.poem-link{flex:0 0 auto;font-size:10px;color:#e9c96a;text-decoration:none;border:1px solid rgba(246,214,124,.4);border-radius:999px;padding:3px 9px;white-space:nowrap;opacity:.85}
+.poem-link:hover{opacity:1;background:rgba(246,214,124,.12)}
+.poem-body{direction:rtl}
+.couplet{display:flex;justify-content:space-between;gap:14px;padding:3.5px 2px;border-radius:6px}
+.couplet:nth-child(odd){background:rgba(255,255,255,.025)}
+.couplet .m1,.couplet .m2{flex:1;font-size:13.5px;line-height:2.05;color:#f5ecd7}
+.couplet .m1{text-align:right}
+.couplet .m2{text-align:left}
+.proses{font-size:12.5px;line-height:2.15;color:#efe6cf;margin:6px 2px;text-align:justify}
+.poem-shahad{margin:10px 4px 0;border:1px dashed rgba(196,181,253,.4);background:rgba(139,92,246,.08);border-radius:12px;padding:8px 10px}
+.poem-shahad .ps-t{font-size:10.5px;color:#c4b5fd;letter-spacing:1px;margin-bottom:4px}
+.poem-shahad .couplet .m1,.poem-shahad .couplet .m2{font-size:12px;color:#dcd4f5}
+.poem-err{border:1px solid rgba(248,113,113,.45);background:rgba(248,113,113,.09);border-radius:12px;padding:10px 12px;color:#fecaca;font-size:12px;line-height:2}
+.poem-err button{margin-top:6px;font-size:11px;padding:4px 14px;border-radius:8px;border:1px solid rgba(248,113,113,.6);background:rgba(248,113,113,.16);color:#fecaca;cursor:pointer}
+.poem-foot{text-align:center;font-size:10.5px;color:#a8978a;letter-spacing:.4px;margin-top:10px;line-height:2}
+.poem-foot b{color:#d8b4fe}
+.poem-role{display:inline-block;font-size:10px;color:#ffd9ec;background:rgba(236,72,153,.18);border:1px solid rgba(236,72,153,.4);border-radius:999px;padding:1px 10px;margin-bottom:2px}
+.poem-snap{white-space:pre-wrap;font-family:inherit;font-size:12px;line-height:2.1;color:#f3e9c8;background:rgba(255,244,214,.05);border:1px solid rgba(246,214,124,.22);border-radius:12px;padding:12px 14px;margin:8px 2px 2px}
+.couplet-gap{display:flex;align-items:center;justify-content:center;gap:16px;margin:4px 0;color:#c4b5fd;font-size:13px;letter-spacing:6px}
+.couplet-gap::before,.couplet-gap::after{content:'';flex:1;max-width:180px;height:1px;background:linear-gradient(90deg,transparent,rgba(196,181,253,.45),transparent)}
+
+/* ===== v1.8.0: کادرهای طلایی جایگاه (slot) — یک چیدمان هندسی واحد برای نتایج، PNG و HTML ===== */
+#results.slotmode{padding:14px 12px}
+.slotstage-wrap{display:flex;justify-content:center}
+.slotstage{position:relative;margin:4px auto;width:min(100%, calc(var(--slot-hmax, 76vh) * var(--slot-aspect, 1.15)));max-width:100%;direction:rtl}
+.slotstage.ltr{direction:ltr}
+.slotband{position:absolute;box-sizing:border-box;display:flex;align-items:flex-end;justify-content:center;overflow:visible}
+.slotband-label{position:absolute;top:0;left:0;right:0;text-align:center;font-size:9.5px;font-weight:700;color:#e9c96a;letter-spacing:.2px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 4px #000}
+.slot{position:absolute;box-sizing:border-box}
+.slot-frame{position:absolute;inset:0;border:1.6px solid rgba(246,214,124,.6);border-radius:13px;background:rgba(10,5,18,.32);box-shadow:inset 0 0 26px rgba(0,0,0,.55), 0 0 22px rgba(201,162,39,.12), inset 0 0 0 3px rgba(10,5,18,.35);pointer-events:none;z-index:4}
+.slot-frame::after{content:'';position:absolute;inset:4px;border:1px solid rgba(246,214,124,.32);border-radius:9px;pointer-events:none}
+.slot-pos{position:absolute;top:-10px;left:50%;transform:translateX(-50%);z-index:6;font-size:8px;font-weight:700;color:#ffd9ec;background:rgba(236,72,153,.9);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:1px 8px;white-space:nowrap;max-width:96%;overflow:hidden;text-overflow:ellipsis;box-shadow:0 2px 6px rgba(0,0,0,.55)}
+.slot .tarot-card{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;opacity:1!important;transform:none!important;animation:none!important;padding:3px!important;border:0!important;background:transparent!important;border-radius:11px!important;overflow:visible!important;z-index:3}
+.slot .flip-inner{aspect-ratio:auto!important;height:100%!important;width:100%!important}
+.slot .art-btn{height:100%!important;width:100%!important;border-radius:10px}
+.slot .face{border-radius:9px}
+.slot .meta,.slot .info{display:none!important}
+.slot .order{top:4px!important;inset-inline-start:4px!important;width:19px!important;height:19px!important;font-size:8.5px!important}
+.slot .cap{padding:2px 3px 3px}
+.slot .cap b{font-size:8.6px;line-height:1.55}
+.slot .cap i{display:none}
+.slot .ori{position:absolute;bottom:2px;inset-inline-end:2px;z-index:5;font-size:8px!important;padding:1px 6px!important;margin:0!important}
+@media (max-width:640px){ .slot-pos{font-size:7px;padding:0 6px} .slot .cap b{font-size:7px} }
+.dense-stage-scroll .slotstage{width:980px;max-width:none}
+.dense-stage-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;padding-bottom:8px}
+.slotmode .group{max-width:660px;margin:10px auto 0}
+.slotmode .group .ggrid{grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));justify-content:center}
+.slotmode .xtile{max-width:230px;width:100%}
+
+@media print{}
+.fate-export-results .slotstage{--slot-hmax:980px !important; width:100%; max-width:none}
+.fate-export-results .slotstage-wrap{justify-content:center}
+.fate-export-results .dense-stage-scroll{overflow:visible;padding-bottom:0}
+.fate-export-results .dense-stage-scroll .slotstage{width:1180px}
 </style>
 <style id="engine2-css">
 /* ===== موتورهای نوینِ فال‌های بومی و باستانی (لیتومانسی + رونزهای الدر فوتارک) ===== */
@@ -575,7 +653,7 @@
 </head>
 <body>
 <div class="card">
-  <button id="guideBtn" class="guide-btn" type="button" title="راهنمای همهٔ ۳۷ فال برنامه">📖 راهنمای فال‌ها</button>
+  <button id="guideBtn" class="guide-btn" type="button" title="راهنمای همهٔ ۴۶ فال برنامه">📖 راهنمای فال‌ها</button>
   <button id="historyBtn" class="guide-btn history-btn" type="button" title="تاریخچهٔ فال‌های این ماه — قابل بازیابی با یک لمس">🕘 تاریخچه</button>
   <div class="hero" role="img" aria-label="فال تاروت — اسطرلاب، کرهٔ بلورین و کارت‌های زیر مهتاب">
     <div class="hero-veil"></div>
@@ -652,8 +730,8 @@
   </div>
 
   <div class="stats" id="stats">
-    <div class="stat"><b id="sCount">0</b><span>کارت یکتا</span></div>
-    <div class="stat"><b id="sAttempts">0</b><span>کل چرخش</span></div>
+    <div class="stat"><b id="sCount">0</b><span id="sCountLbl">کارت یکتا</span></div>
+    <div class="stat"><b id="sAttempts">0</b><span id="sAttemptsLbl">کل چرخش</span></div>
     <div class="stat"><b id="sColl">0</b><span>تکرار دور ریخته</span></div>
     <div class="stat"><b id="sApi">-</b><span>درخواست API</span></div>
   </div>
@@ -725,11 +803,24 @@
   </div>
 </div>
 
+<div class="overlay" id="poemSrcOverlay" role="dialog" aria-modal="true" aria-labelledby="poemSrcTitle">
+  <div class="modal" style="max-width:560px">
+    <div class="mhead"><b id="poemSrcTitle">📖 انتخاب منبع شعر</b><button class="mclose" id="poemSrcClose">✕</button></div>
+    <div class="mnote" id="poemSrcNote">این شاعر دو گنجینه دارد؛ یکی را انتخاب کن. انتخابت برای فال‌های بعدی همین شاعر به خاطر سپرده می‌شود.</div>
+    <div class="qsec">
+      <div class="qopts" id="poemSrcOpts" style="grid-template-columns:1fr"></div>
+    </div>
+    <div class="mbtns">
+      <button id="poemSrcOk" class="primary">✅ همین منبع</button>
+    </div>
+  </div>
+</div>
+
 
 <div class="overlay" id="guideOverlay" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
   <div class="modal guide-modal">
     <div class="mhead"><b id="guideTitle">📖 راهنمای فال‌ها</b><button class="mclose" id="guideClose">✕ بستن</button></div>
-    <div class="mnote">هر ۳۷ فال برنامه — از سریع و نقطه‌زن تا عمیق و عرفانی، از غربی تا شرقی. جلوی هر اسم، نقطهٔ وضعیت <b>همین لحظه</b> نشسته است؛ اسم انگلیسی زیر هر فال وسط‌چین و توضیحش زیرش راست‌چین است.</div>
+    <div class="mnote">هر ۴۶ فال برنامه — از سریع و نقطه‌زن تا عمیق و عرفانی، از غربی تا شرقی و تفأل شاعرانه. جلوی هر اسم، نقطهٔ وضعیت <b>همین لحظه</b> نشسته است؛ اسم انگلیسی زیر هر فال وسط‌چین و توضیحش زیرش راست‌چین است.</div>
     <div class="guide-body" id="guideBody"></div>
     <div class="g-foot">🚦 <b>قانون‌های طلایی همهٔ سنت‌ها:</b> ① در اوج هیجان (خشم، گریه، وحشت یا مستی) هرگز فال مگیر — فال همان لحظه را آینه می‌کند؛ اول ۱۰ دقیقه آرام شو. ② با چشم‌های از خستگی‌سوخته (نیمه‌شب به بعد) نیا — شهود خوابیده است. ③ همان سؤال را در همان روز یا همان هفته تکرار مکن (هگزاگرام ۴، Meng): اولین جواب، خالص‌ترین جواب است؛ تکرار یعنی بی‌حرمتی به اوراکل. ④ نقطه‌ها بر پایهٔ ساعت محلی دستگاه، طلوع و غروب واقعی، روز هفته، تقویم شمسی و فاز ماه محاسبه می‌شوند.</div>
     <div class="mbtns"><button id="guideOk" class="primary">فهمیدم 🌙</button></div>
@@ -893,7 +984,7 @@ const READING_NOTE={
   litho:'نوع خوانش: سنگ‌خوانیِ هرمسی — نقشهٔ میدان و تکنیک؛ انرژی‌های حاکم بر موقعیت را نشان می‌دهد، نه ضمانتِ یک رویداد خاص؛ برای نیت‌های باز و کیهانی طراحی شده است.',
   runes:'نوع خوانش: اوراکلِ رونیک — سه نورن (گذشته/اکنون/آینده) و ستونِ ایگدراسیل؛ رونزها مستقیم و بی‌تعارف سخن می‌گویند؛ پاسخ‌ها را با صراحتِ خودشان بپذیر.'
 };
-const SPREAD_EN={free:'Free Draw',one:'One Card',two:'Crossroads',yesno:'Yes or No',blind:'Johari Window',cross5:'Simple Cross',compat:'Compatibility',karma:'Karmic Lessons',horseshoe:'Horseshoe',mirror:'Relationship Mirror',fork:'Fork of Fate',ankh:'Ankh',celtic:'Celtic Cross',tree:'Tree of Life',zodiac:'Year Wheel',houses:'12 Houses',matrix:'Life Matrix',custom:'Custom 3-Card',wealth:'Wealth Path',tetractys:'Tetractys',chakra:'Seven Chakras',dhyani:'Five Dhyani Buddhas',valleys:'Seven Valleys',samsara:'Wheel of Samsara',loshu:'Lo Shu Square',iching:'I Ching (Three-Coin Method)',tmo:'Tibetan Mo (Mipham 36)',litho:'Lithomancy (Sixteen Hermetic Stones)',runes:'Elder Futhark — Three Norns & Yggdrasil',portrait9:'Lenormand Portrait',romany:'Romany Spread',decan36:'36 Decans',gt:'Grand Tableau'};
+const SPREAD_EN={free:'Free Draw',one:'One Card',two:'Crossroads',yesno:'Yes or No',blind:'Johari Window',cross5:'Simple Cross',compat:'Compatibility',karma:'Karmic Lessons',horseshoe:'Horseshoe',mirror:'Relationship Mirror',fork:'Fork of Fate',ankh:'Ankh',celtic:'Celtic Cross',tree:'Tree of Life',zodiac:'Year Wheel',houses:'12 Houses',matrix:'Life Matrix',custom:'Custom 3-Card',wealth:'Wealth Path',tetractys:'Tetractys',chakra:'Seven Chakras',dhyani:'Five Dhyani Buddhas',valleys:'Seven Valleys',samsara:'Wheel of Samsara',loshu:'Lo Shu Square',iching:'I Ching (Three-Coin Method)',tmo:'Tibetan Mo (Mipham 36)',litho:'Lithomancy (Sixteen Hermetic Stones)',runes:'Elder Futhark — Three Norns & Yggdrasil',portrait9:'Lenormand Portrait',romany:'Romany Spread',decan36:'36 Decans',gt:'Grand Tableau',hafez:'Hafez (Tafal) - Divan of Hafez',moulavi:'Mowlavi (Tafal) - Masnavi & Divan-e Shams',saadi:'Sadi (Tafal) - Ghazals & Golestan',khayyam:'Khayyam (Tafal) - Rubaiyat',hashtkhan:'Hasht-Khan-e Sokhan (Eight-Course Tafal)'};
 
 // کارت‌های ذاتاً تاریک: وارونه‌شدنشان «منفی در منفی» است و از شدت معنیِ سخت می‌کاهد
 const DARK_CARDS=new Set(['The Tower','The Devil','Death','Three of Swords','Nine of Swords','Ten of Swords','Five of Pentacles','Five of Cups']);
@@ -1906,6 +1997,56 @@ const SPREADS = [
        {t:'ناخودآگاه × گذشته', h:'ریشهٔ پنهان قدیمی'},
        {t:'ناخودآگاه × حال', h:'جریان زیرپوستی الان'},
        {t:'ناخودآگاه × آینده', h:'آنچه از زیر آماده می‌شود'}]}]},
+
+  /* ---------- ✿ تفأل شاعرانه (گنجور) — متن اشعار لحظه‌ای از ganjoor.net خوانده می‌شود ---------- */
+  {id:'hafez', group:'✿ تفأل شاعرانه (گنجور)', name:'تفأل حافظ — لسان‌الغیب', icon:'🖋️', cards:null, poem:{key:'hafez'},
+   why:'تفأل اصیل شیرازی: یک عدد رندوم از ۱ تا ۴۹۵ غزل دیوان قزوینی-غنی کشیده می‌شود و متن کامل همان غزل — مطلع تا مقطع — لحظه‌ای و مستقیم از سایت گنجور خوانده و نمایش داده می‌شود. مطلع غزل بعدی هم به‌عنوان «شاهد فال» می‌آید.',
+   intent:'نیت را در دل روشن و مشخص ببند — نه برای آزمودن شاعر («ببینم حافظ راست می‌گوید یا نه») و نه برای سؤال‌های مادیِ سخیف؛ یک فاتحه نثار روح لسان‌الغیب کن و شفاف نیت کن.',
+   en:'Taf\'al-e Hafez — The Divan of Hafez', time:'night',
+   timeNote:'شبِ یلدا کلاسیک‌ترین لحظهٔ تفأل است؛ ولی در هر زمانی با دلی آرام اثر می‌کند.',
+   guide:'روش برنامه: یک عدد رندوم (۱ تا ۴۹۵) کشیده می‌شود؛ همان غزلِ دیوان قزوینی-غنی از سایت گنجور خوانده می‌شود؛ و مطلع یا سه بیت نخستِ غزلِ بعدی به‌عنوان «شاهد فال» — گواه و مؤیدِ فال — زیر همان غزل می‌آید (اگر غزلِ ۴۹۵ آمد، غزلِ اول شاهدش می‌شود). فقط «غزلیات» ملاک تفأل است؛ قصاید، قطعات، مثنویات و رباعیاتِ حافظ به تفأل ربطی ندارند. آداب اصیل نیت: سکوت و وقار، فاتحه یا درود برای روح خواجه، و خطاب مشهور: «ای حافظ شیرازی، تو محرم هر رازی؛ به حق شاخ نباتت ما را به مراد دل برسان». متن شعر با اینترنت از ganjoor.net خوانده می‌شود و نیت‌گذاری، مکان و زمان را خودت انتخاب کن — این تفأل آینه است، حکم صریح نیست.',
+   sourceNote:'📖 فقط غزل‌ها (۴۹۵ عدد — تصحیح قزوینی-غنی) • مطلع/سه بیت نخست غزل بعدی = شاهد فال',
+   rows:null},
+
+  {id:'moulavi', group:'✿ تفأل شاعرانه (گنجور)', name:'تفأل مولانا — مثنوی یا دیوان شمس', icon:'📖', cards:null, poem:{key:'moulavi', def:'masnavi', sources:[
+       {id:'masnavi', label:'مثنوی معنوی', desc:'۶ دفتر در ۹۷۲ بخش (سرفصلی) • هزلیات صریح همیشه کنار گذاشته می‌شود'},
+       {id:'shams',   label:'دیوان شمس (غزلیات شمس)', desc:'۳۲۳۰ غزل (تصحیح فروزانفر) • برای غزل‌های بلندتر از ۱۵ بیت، فقط ۷ بیت آغازین + ۳ بیت پایانی خوانده می‌شود'}]},
+   why:'دو گنجینهٔ بزرگ مولانا هرکدام حال‌وهوای خودش را دارد؛ منبع را در همین بخشِ توضیحات انتخاب کن: مثنوی معنوی (روایت و حکمت — با حذف هزلیات صریح) یا دیوان شمس (جذبه و شورِ سماع).',
+   intent:'نیت روی یک گره یا مسیرِ سلوکی؛ سؤال را در دلت روشن کن («از این وضعیت چه درسی دارم و به کجا می‌رسم؟»). از مثنوی پاسخ‌های روایی و از شمس پاسخ‌های اوج‌گرفته می‌گیری — هر دو اصیل‌اند.',
+   en:'Taf\'al-e Mowlavi — Masnavi & Divan-e Shams', time:'night',
+   timeNote:'شب؛ مثنوی حال خودمان را می‌دهد و شمس حالِ «چیزی فراتر از خودمان» را.',
+   guide:'روش برنامه: اگر «مثنوی معنوی» را انتخاب کنی، یک عدد رندوم از ۱ تا ۹۷۲ کشیده می‌شود و همان بخشِ سرفصل‌دارِ مثنوی (دفتر ۱ تا ۶، تصحیح نیکلسون) کامل خوانده می‌شود؛ بخش‌های «هزل» صریح — هشت بخش جنسیِ مشخص (۵/۵۹، ۵/۱۶۸ تا ۵/۱۷۰، ۶/۱۰۹، ۶/۱۲۶ تا ۶/۱۲۸) — هرگز نمایش داده نمی‌شوند؛ اگر عدد روی آن‌ها بیفتد برنامه آن‌ها را دور می‌ریزد و دوباره می‌کشد. اگر «دیوان شمس» را انتخاب کنی، یک عدد رندوم از ۱ تا ۳۲۳۰ کشیده می‌شود و همان غزل خوانده می‌شود. متن شعر با اینترنت از ganjoor.net خوانده می‌شود. تفأل به مثنوی در خانقاه‌های مولویه رایج بود؛ خوانش شمس بیشتر هم‌خوانی وجدآمیز می‌طلبد تا سکوت — هر دو را تجربه کن.',
+   sourceNote:'📖 منبع فعلی را با دکمهٔ «تغییر منبع» عوض کن (مثنوی معنوی / دیوان شمس)',
+   rows:null},
+
+  {id:'saadi', group:'✿ تفأل شاعرانه (گنجور)', name:'تفأل سعدی — غزل یا گلستان', icon:'🌷', cards:null, poem:{key:'saadi', def:'ghazals', sources:[
+       {id:'ghazals', label:'غزلیات سعدی', desc:'۶۳۷ غزل (طیبات، بدایع، خواتیم، غزلیات قدیم — تصحیح یوسفی/فروغی)'},
+       {id:'golestan', label:'گلستان سعدی', desc:'۲۹۰ حکایت در ۸ باب — دیباچه و خاتمه کنار گذاشته می‌شود؛ از اولِ همان حکایت تا پند پایانی‌اش'}]},
+   why:'دو چهرهٔ سعدی: غزلیات (عاشقانهٔ شفاف و بلورین) و گلستان (حکایت‌های کوتاه با پند پایانی — «مشاورهٔ اخلاقیِ استاد»). منبع را در همین بخشِ توضیحات انتخاب کن.',
+   intent:'نیت روی یک تصمیم یا رابطه؛ اگر جواب شاعرانه می‌خواهی «غزلیات» و اگر «پند عملی استاد» می‌خواهی «گلستان» را بردار.',
+   en:'Taf\'al-e Sa\'di — Ghazals & Golestan', time:'day',
+   timeNote:'روشنایی روز؛ سعدی استادِ وضوح است و در نور روز بهتر شنیده می‌شود.',
+   guide:'روش برنامه: اگر «غزلیات سعدی» را انتخاب کنی، یک عدد رندوم از ۱ تا ۶۳۷ کشیده می‌شود و همان غزلِ کامل (مطلع تا مقطع) از گنجور خوانده می‌شود. اگر «گلستان» را انتخاب کنی، یک عدد رندوم از ۱ تا ۲۹۰ کشیده می‌شود؛ آن عدد سراسر ۸ بابِ گلستان پخش می‌شود (باب اول ۴۱ حکایت، دوم ۴۸، سوم ۲۸، چهارم ۱۴، پنجم ۲۱، ششم ۹، هفتم ۲۰، هشتم ۱۰۹) و نزدیک‌ترین «حکایت» به آن بخش تا پندِ پایانی‌اش خوانده می‌شود (دیباچه و خاتمهٔ کتاب جزو فال نیستند). متن با اینترنت از ganjoor.net خوانده می‌شود. سعدی آینهٔ شفاف است نه جامِ جهان‌بین — جوابش معمولاً روشن، زمینی و مستقیم است؛ برای «رازِ پشت پرده» حافظ بهتر است.',
+   sourceNote:'📖 منبع فعلی را با دکمهٔ «تغییر منبع» عوض کن (غزلیات / گلستان)',
+   rows:null},
+
+  {id:'khayyam', group:'✿ تفأل شاعرانه (گنجور)', name:'تفأل خیام — رباعیات', icon:'🍷', cards:null, poem:{key:'khayyam'},
+   why:'فالِ «دمِ غنیمت»: یک عدد رندوم از ۱ تا ۱۷۸ رباعی (تصحیح فروغی-غنی) کشیده می‌شود و از همان‌جا «بستهٔ سه‌گانه» — رباعی خودش + دو رباعیِ پیاپیِ بعدش — نمایش داده می‌شود.',
+   intent:'نیت روی یک تصمیمِ «همین حالا»؛ خیام به تو «پاسخِ قطعی غیبی» نمی‌دهد، بلکه آینه‌ای است رو به لحظه و فرصتِ ازدست‌رفتنی. برای کشف و شهودِ تهییجی حافظ مناسب‌تر است.',
+   en:'Taf\'al-e Khayyam — Rubaiyat', time:'night',
+   timeNote:'شب و خلوت؛ رباعی خیام در هیاهو نازک می‌شود مثل شرابِ کهنه.',
+   guide:'روش برنامه: یک عدد رندوم از ۱ تا ۱۷۸ کشیده می‌شود و سه رباعی پیاپی (از همان‌جا به بعد، با پیچش به اولِ مجموعه اگر به آخر رسید) نمایش داده می‌شود: «پاسخِ اصلی»، «بسطِ فضا» و «شاهدِ فال». این همان ساختار «بستهٔ سه‌گانه» است که در نسخه‌شناسیِ رباعیات پیشنهاد شده — چون هر رباعی فقط دو بیت است و به‌تنهایی «کپسولی» است. خیام در برابر غیب، لاادری است («کس در نگشود زین معمّا دری»)؛ فالِ او راهنمای عمل در همین لحظه است، نه انتظار از آینده. متن با اینترنت از ganjoor.net خوانده می‌شود.',
+   sourceNote:'📖 فقط رباعیات (۱۷۸ عدد — تصحیح فروغی-غنی) • سه رباعی پیاپی: پاسخ اصلی + بسط فضا + شاهد فال',
+   rows:null},
+
+  {id:'hashtkhan', group:'✿ تفأل شاعرانه (گنجور)', name:'هشت‌خوان سخن — تفأل ترکیبی', icon:'🍽️', cards:null, poem:{key:'hashtkhan'},
+   why:'یک نیت، یک سفرهٔ شعر: برنامه هشت عدد رندوم مستقل می‌کشد و هشت «خوان» از چهار قلهٔ شعر فارسی — حافظ، خیام (سه بار)، سعدی (دو بار) و مولانا (دو بار) — را پشت سر هم پیش رویت می‌چیند؛ متن هر هشت‌شان لحظه‌ای از گنجور خوانده می‌شود.',
+   intent:'برای سؤال‌های بزرگ که از یک آینه جواب نمی‌گیرند («مسیر کلی این راه چیست؟») — نیت را یک‌بار و روشن ببند و همهٔ خوان‌ها را با هم بخوان؛ آن‌ها را نه تکه‌تکه، بلکه به‌عنوان یک «سفره» تفسیر کن.',
+   en:'Hasht-Khan-e Sokhan — The Eight-Course Taf\'al', time:'night',
+   timeNote:'شبِ یلدا یا شب‌های خلوت؛ هشت‌خوان به وقت و حال می‌خواهد.',
+   guide:'روش برنامه — هشت عدد رندومِ مستقل از هم: ۱) غزل حافظ (۱ تا ۴۹۵). ۲) رباعی خیام — «پاسخ اصلی» (۱ تا ۱۷۸). ۳) رباعی خیام — «بسط فضا» (۱ تا ۱۷۸، مستقل از قبلی). ۴) رباعی خیام — «شاهد فال» (۱ تا ۱۷۸، مستقل). ۵) غزل سعدی (۱ تا ۶۳۷). ۶) گلستان سعدی (۱ تا ۲۹۰ — سراسر ۸ باب پخش می‌شود). ۷) مثنوی معنوی (۱ تا ۹۷۲ با حذف همیشگیِ هزلیات صریح — هشت بخش مشخص هیچ‌وقت نمی‌آیند؛ اگر بیفتد عدد دور ریخته و دوباره کشیده می‌شود). ۸) دیوان شمس (غزلیات شمس، ۱ تا ۳۲۳۰). خروجی، هشت برگه/خوان به‌ترتیب است؛ خوان‌های خیام عمداً مستقل‌اند تا هم‌نوایی تصادفی‌شان خودش پیام باشد. متن شعرها با اینترنت از ganjoor.net خوانده می‌شود. این تفأل را «هشت‌خوان سخن» نامیدیم — هشت سینی از روی یک سفره: غزل لسان‌الغیب، سه رباعی دم‌غنیمتی، غزل و گلستان استاد سعدی، و دو صدای مولوی (مثنوی راوی و شمسِ سماع).',
+   sourceNote:'📖 هشت خوانِ مستقل: ۱ حافظ • ۲-۴ خیام (پاسخ/بسط/شاهد) • ۵ غزل سعدی • ۶ گلستان سعدی • ۷ مثنوی معنوی (بی‌هزل) • ۸ دیوان شمس',
+   rows:null},
 
   /* ---------- ⛔ NOT RECOMMENDED ---------- */
   {id:'romany', group:NRG, name:'چیدمان رومانیایی / فال کولی‌ها (Romany)', icon:'🧿', cards:21, notRecommended:true, dense:true,
@@ -2934,7 +3075,329 @@ function renderEngineResult(spread, data, engine, comp){
 }
 const ENGINE_COMPUTE={iching:ichingCompute, mo:moCompute, litho:lithoCompute, runes:runesCompute};
 const ENGINE_RENDER={iching:renderEngineIChing, mo:renderEngineMo, litho:renderEngineLithomancy, runes:renderEngineRunes};
-const ENGINE_DECK_UNIT={'iching-64':'خط (۶ خط × ۳ سکه)','mo-36':'پرتاب تاس','litho-16':'سنگ (از ۱۶)','futhark-24':'رونز (از ۲۴)'};
+const ENGINE_DECK_UNIT={'iching-64':'خط (۶ خط × ۳ سکه)','mo-36':'پرتاب تاس','litho-16':'سنگ (از ۱۶)','futhark-24':'رونز (از ۲۴)','poem':'شعر / بخش'};
+
+/* ===== تفأل شاعرانه — متن اشعار لحظه‌ای از API گنجور (api.ganjoor.net؛ CORS-آزاد) =====
+   عدد رندوم کشیده می‌شود → همان شماره شعر از سایت گنجور خوانده و نمایش داده می‌شود.
+   حافظ: ۱..۴۹۵ غزل قزوینی-غنی (+ شاهد فال: مطلع/۳ بیت نخست غزل بعدی)
+   خیام: ۱..۱۷۸ رباعی فروغی-غنی (سه رباعی پیاپی: پاسخ اصلی / بسط فضا / شاهد فال)
+   سعدی: ۶۳۷ غزل یوسفی/فروغی یا ۲۹۰ حکایت گلستان (سراسر ۸ باب؛ دیباچه/خاتمه کنار گذاشته می‌شود)
+   مثنوی: ۱..۹۷۲ بخش (۶ دفتر، نیکلسون/گنجور) — هزلیات صریح همیشه حذف می‌شود
+   شمس: ۱..۳۲۳۰ غزل فروزانفر
+   هشت‌خوان سخن: هشت عدد مستقل (حافظ، خیام×۳، غزل سعدی، گلستان، مثنوی، شمس) */
+const POEM_API='https://api.ganjoor.net/api/ganjoor/';
+const POEM_WEB='https://ganjoor.net/';
+const MASNAVI_COUNTS=[172,115,228,139,178,140];
+const MASNAVI_OFFSETS=(function(){ const a=[0]; for(let i=0;i<6;i++) a.push(a[i]+MASNAVI_COUNTS[i]); return a; })();
+const MASNAVI_TOTAL=MASNAVI_OFFSETS[6];   // ۹۷۲ بخش
+/* هزلیات صریح مثنوی (شاخص تجمعی ۱..۹۷۲) — هرگز نمایش داده نمی‌شود؛ عدد روی آن‌ها بیفتد دوباره کشیده می‌شود:
+   ۵/۵۹ (کنیزک و خر با کدو) • ۵/۱۶۸ (ورود خلیفه نزد کنیزک برای جماع) • ۵/۱۶۹ (ضعف شهوت خلیفه/قوت شهوت امیر)
+   ۵/۱۷۰ (فاش‌کردن راز — ادامهٔ همان مجلس) • ۶/۱۰۹ (امرد و خشت‌ها) • ۶/۱۲۶-۱۲۸ (مفتون‌شدن قاضی بر زن جوحی — صندوق) */
+const MASNAVI_FORBIDDEN=[713,822,823,824,941,958,959,960];
+const GOLESTAN_COUNTS=[41,48,28,14,21,9,20,109];
+const GOLESTAN_OFFSETS=(function(){ const a=[0]; for(let i=0;i<8;i++) a.push(a[i]+GOLESTAN_COUNTS[i]); return a; })();
+const GOLESTAN_TOTAL=GOLESTAN_OFFSETS[8]; // ۲۹۰ حکایت
+const GOLESTAN_BABS=['باب اول — در سیرت پادشاهان','باب دوم — در اخلاق درویشان','باب سوم — در فضیلت قناعت','باب چهارم — در فواید خاموشی','باب پنجم — در عشق و جوانی','باب ششم — در ضعف و پیری','باب هفتم — در تأثیر تربیت','باب هشتم — در آداب صحبت'];
+const poemSrcChoice={};
+try{ Object.assign(poemSrcChoice, JSON.parse(localStorage.getItem('fatePoemSrc')||'{}')||{}); }catch(e){}
+function poemSrcId(s){ const d=(s.poem && s.poem.def)||null; return d? (poemSrcChoice[s.id]||d) : null; }
+function poemUnitCountFa(key){ return {hafez:'۱ غزل + شاهد', moulavi:'۱ بخش', saadi:'۱ اثر', khayyam:'۳ رباعی', hashtkhan:'۸ خوان'}[key]||''; }
+function masnaviRef(g){ g=Math.max(1,Math.min(MASNAVI_TOTAL,g|0)); for(let b=0;b<6;b++){ if(g<=MASNAVI_OFFSETS[b+1]) return {d:b+1, local:g-MASNAVI_OFFSETS[b]}; } return {d:6, local:MASNAVI_COUNTS[5]}; }
+function golestanRef(g){ g=Math.max(1,Math.min(GOLESTAN_TOTAL,g|0)); for(let b=0;b<8;b++){ if(g<=GOLESTAN_OFFSETS[b+1]) return {b:b+1, local:g-GOLESTAN_OFFSETS[b]}; } return {b:8, local:GOLESTAN_COUNTS[7]}; }
+/* کشش عدد بی‌بایاس از uint16 (ردِ نمونه‌های ته‌ماندهٔ تقسیم) */
+function poemDrawIndex(raw, state, max){ const limit=Math.floor(65536/max)*max; while(true){ if(state.i>=raw.length){ const a=new Uint16Array(16); crypto.getRandomValues(a); for(let k=0;k<a.length;k++) raw.push(a[k]); } const v=raw[state.i++]; if(v<limit) return v%max; } }
+function drawMasnaviG(raw, state){ let g, guard=0; do{ g=poemDrawIndex(raw,state,MASNAVI_TOTAL)+1; guard++; }while(MASNAVI_FORBIDDEN.indexOf(g)>=0 && guard<400); return {g:g, rerolls:guard-1}; }
+/* کش فهرست شعرهای هر مجموعه (id و تیتر به‌ترتیب شماره) */
+const poemCatCache=new Map();
+async function poemIndexFor(catId){
+  if(poemCatCache.has(catId)) return poemCatCache.get(catId);
+  const p=(async()=>{
+    let r;
+    try{ r=await fetchWithTimeout(POEM_API+'cat/'+catId, 45000); }catch(e){ throw new Error('اتصال به گنجور (api.ganjoor.net) برقرار نشد — اینترنت را چک کن'); }
+    if(!r || !r.ok) throw new Error('فهرست اشعار گنجور در دسترس نبود (HTTP '+(r? r.status:'?')+')');
+    let d; try{ d=await r.json(); }catch(e){ throw new Error('پاسخ گنجور خوانا نبود (JSON نامعتبر)'); }
+    const poems=(d && d.cat && Array.isArray(d.cat.poems))? d.cat.poems : [];
+    if(!poems.length) throw new Error('فهرست اشعار گنجور خالی بود');
+    return poems.map(p=>({id:p.id, title:(p.title||'').replace(/\s+/g,' ').trim()}));
+  })();
+  poemCatCache.set(catId,p);
+  p.catch(()=>{ poemCatCache.delete(catId); });
+  return p;
+}
+function poemStripHtml(s){ return String(s||'').replace(/<br\s*\/?>/gi,' ').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim(); }
+/* تبدیل verses به بلوک‌های نمایش: 0/1 = بیت (مصرع اول/دوم) • -1 = نثر (گلستان) */
+function parsePoemJson(d){
+  const blocks=[]; const vs=Array.isArray(d.verses)? d.verses.slice() : [];
+  vs.sort((a,b)=>(a.vOrder||0)-(b.vOrder||0));
+  let hemist=null;
+  vs.forEach(v=>{
+    const t=poemStripHtml(v.text);
+    if(!t) return;
+    const vp=(v.versePosition===undefined? null : v.versePosition);
+    if(vp===-1 || vp===null){ blocks.push({t:'p', a:t}); hemist=null; return; }
+    if(vp===0){ hemist=t; }
+    else if(hemist!=null){ blocks.push({t:'c', a:hemist, b:t}); hemist=null; }
+    else blocks.push({t:'c', a:t, b:''});
+  });
+  if(hemist!=null) blocks.push({t:'c', a:hemist, b:''});
+  return { title:(d.title||'شعر').replace(/\s+/g,' ').trim(), fullTitle:String(d.fullTitle||d.title||'').replace(/\s+/g,' ').trim(), blocks:blocks };
+}
+/* بارگذاری یک «واحد» — واحد حامل cat و idx (۱-مبنایی) است */
+const poemJsonCache=new Map();
+function u2rel(u){ return (u && u.url)? u.url : ''; }
+async function fetchPoemForUnit(u){
+  const poems=await poemIndexFor(u.cat);
+  const idx=Math.max(1, Math.min(poems.length, u.idx|0));
+  const rec=poems[idx-1];
+  if(!rec) throw new Error('شمارهٔ شعر در فهرست گنجور پیدا نشد');
+  if(poemJsonCache.has(rec.id)) return poemJsonCache.get(rec.id);
+  const p=(async()=>{
+    let r;
+    try{ r=await fetchWithTimeout(POEM_API+'poem/'+rec.id, 60000); }catch(e){ throw new Error('اتصال به گنجور (api.ganjoor.net) برقرار نشد — اینترنت را چک کن'); }
+    if(!r || !r.ok) throw new Error('گرفتن شعر از گنجور ممکن نشد (HTTP '+(r? r.status:'?')+') — اتصال اینترنت را چک کن');
+    let d; try{ d=await r.json(); }catch(e){ throw new Error('پاسخ گنجور خوانا نبود (JSON نامعتبر)'); }
+    const parsed=parsePoemJson(d);
+    if(!parsed.blocks.length) throw new Error('متن شعر از گنجور خوانده نشد');
+    parsed.url=/^https?:/i.test(String(d.fullUrl||''))? String(d.fullUrl) : POEM_WEB+String(d.fullUrl||u2rel(u)).replace(/^\//,'');
+    parsed.apiTitle=rec.title;
+    return parsed;
+  })();
+  poemJsonCache.set(rec.id,p);
+  p.catch(()=>{ poemJsonCache.delete(rec.id); });
+  return p;
+}
+function poemUnitsFor(key, srcId, numbers){
+  const fa=faNum, u=[];
+  const hafezUnit=(n,role)=>({role:role||null, poet:'حافظ', book:'حافظ » غزلیات (قزوینی-غنی)', n:n, title:'غزل شمارهٔ '+fa(n), cat:24, idx:n, url:'hafez/ghazal/sh'+n});
+  const khayyamUnit=(n,role)=>({role:role||null, poet:'خیام', book:'خیام » رباعیات (فروغی-غنی)', n:n, title:'رباعی شمارهٔ '+fa(n), cat:31, idx:n, url:'khayyam/robaee/sh'+n});
+  const saadiGhazalUnit=(n,role)=>({role:role||null, poet:'سعدی', book:'سعدی » غزلیات (یوسفی/فروغی)', n:n, title:'غزل شمارهٔ '+fa(n), cat:120, idx:n, url:'saadi/divan/ghazals/sh'+n});
+  const GOLESTAN_CATS=[1666,1667,1668,1669,1670,1671,1672,1673];
+  const golestanUnit=(g,role)=>{ const r=golestanRef(g); return {role:role||null, poet:'سعدی', book:'سعدی » گلستان » '+GOLESTAN_BABS[r.b-1], n:g, title:'حکایت شمارهٔ '+fa(r.local)+' — '+GOLESTAN_BABS[r.b-1], cat:GOLESTAN_CATS[r.b-1], idx:r.local, url:'saadi/golestan/gbab'+r.b+'/sh'+r.local}; };
+  const MASNAVI_CATS=[104,105,106,107,108,109];
+  const masnaviUnit=(g,role)=>{ const r=masnaviRef(g); return {role:role||null, poet:'مولانا', book:'مولانا » مثنوی معنوی » دفتر '+fa(r.d), n:g, title:'بخش شمارهٔ '+fa(r.local)+' — دفتر '+fa(r.d), cat:MASNAVI_CATS[r.d-1], idx:r.local, url:'moulavi/masnavi/daftar'+r.d+'/sh'+r.local}; };
+  const shamsUnit=(n,role)=>({role:role||null, poet:'مولانا', book:'مولانا » دیوان شمس » غزلیات (فروزانفر)', n:n, title:'غزل شمارهٔ '+fa(n), cat:99, idx:n, url:'moulavi/shams/ghazalsh/sh'+n});
+  const nxt=(n,k,max)=>((n-1+k)%max)+1;
+  if(key==='hafez'){ u.push(Object.assign(hafezUnit(numbers[0]), {shahadNext:nxt(numbers[0],1,495)})); }
+  else if(key==='khayyam'){ const b=numbers[0]; u.push(khayyamUnit(b,'پاسخِ اصلی')); u.push(khayyamUnit(nxt(b,1,178),'بسطِ فضا')); u.push(khayyamUnit(nxt(b,2,178),'شاهدِ فال')); }
+  else if(key==='saadi'){ if(srcId==='golestan') u.push(golestanUnit(numbers[0])); else u.push(saadiGhazalUnit(numbers[0])); }
+  else if(key==='moulavi'){ if(srcId==='shams') u.push(shamsUnit(numbers[0])); else u.push(masnaviUnit(numbers[0])); }
+  else if(key==='hashtkhan'){
+    const n=numbers;
+    u.push(hafezUnit(n[0],'خوانِ اول — غزل لسان‌الغیب'));
+    u.push(khayyamUnit(n[1],'خوانِ دوم — رباعی خیام: پاسخ اصلی'));
+    u.push(khayyamUnit(n[2],'خوانِ سوم — رباعی خیام: بسط فضا'));
+    u.push(khayyamUnit(n[3],'خوانِ چهارم — رباعی خیام: شاهد فال'));
+    u.push(saadiGhazalUnit(n[4],'خوانِ پنجم — غزل سعدی'));
+    u.push(golestanUnit(n[5],'خوانِ ششم — گلستان سعدی'));
+    u.push(masnaviUnit(n[6],'خوانِ هفتم — مثنوی معنوی (بی‌هزل)'));
+    u.push(shamsUnit(n[7],'خوانِ هشتم — دیوان شمس (غزلیات)'));
+  }
+  return u;
+}
+async function runPoem(spread, src){
+  const btnTxt={hafez:'⏳ در حال تفأل زدن لسان‌الغیب…', moulavi:'⏳ در حال تفأل زدن مولانا…', saadi:'⏳ در حال تفأل زدن سعدی…', khayyam:'⏳ در حال تفأل زدن خیام…', hashtkhan:'⏳ در حال چیدن هشت‌خوان سخن…'};
+  btn.disabled=true; btn.textContent=btnTxt[spread.poem.key]||'⏳ در حال تفأل…';
+  if(!navigator.onLine){ showError('تفأل شاعرانه برای خواندن متن شعر به اینترنت نیاز دارد؛ آنلاین شو و دوباره بزن.'); btn.disabled=false; btn.textContent=defaultBtnLabel(); return; }
+  showStatus('در حال کشیدن عددها و خواندن اشعار از گنجور…');
+  try{
+    const data=await acquireEngineRaw(src);
+    const raw=data.raw.slice(); const state={i:0};
+    const key=spread.poem.key, srcId=poemSrcId(spread);
+    let numbers=[], rerolls=0;
+    if(key==='hashtkhan'){
+      const m1=poemDrawIndex(raw,state,495)+1;   // ۱) غزل حافظ
+      const k1=poemDrawIndex(raw,state,178)+1;   // ۲) خیام — پاسخ اصلی
+      const k2=poemDrawIndex(raw,state,178)+1;   // ۳) خیام — بسط فضا
+      const k3=poemDrawIndex(raw,state,178)+1;   // ۴) خیام — شاهد فال
+      const sG=poemDrawIndex(raw,state,637)+1;   // ۵) غزل سعدی
+      const sT=poemDrawIndex(raw,state,GOLESTAN_TOTAL)+1; // ۶) گلستان سعدی
+      const mm=drawMasnaviG(raw,state); rerolls+=mm.rerolls; // ۷) مثنوی معنوی (بی‌هزل)
+      const sS=poemDrawIndex(raw,state,3230)+1;  // ۸) دیوان شمس
+      numbers=[m1,k1,k2,k3,sG,sT,mm.g,sS];
+    }else if(key==='moulavi' && srcId!=='shams'){
+      const mm=drawMasnaviG(raw,state); numbers=[mm.g]; rerolls=mm.rerolls;
+    }else{
+      const maxes={hafez:495, khayyam:178, saadi:(srcId==='golestan'?GOLESTAN_TOTAL:637), moulavi:3230};
+      numbers=[poemDrawIndex(raw,state,maxes[key])+1];
+    }
+    hideError();
+    const units=poemUnitsFor(key, srcId, numbers);
+    lastData={numbers:numbers, raw:data.raw, attempts:numbers.length+rerolls, collisions:rerolls, apiCalls:data.apiCalls, source:data.source, poemSrc:srcId||null};
+    await renderPoetryUnits(spread, units, {source:data.source, apiCalls:data.apiCalls, attempts:lastData.attempts, collisions:rerolls, ts:new Date().toISOString()});
+    recordHistory();
+    hideStatus();
+    if(src!=='local') showStatus('✅ از '+data.source+' — '+data.apiCalls+' درخواست خام.');
+  }catch(e){
+    hideStatus(); showError((e&&e.message)||String(e));
+  }finally{
+    btn.disabled=false; btn.textContent=defaultBtnLabel();
+  }
+}
+function poemMastHtml(spread, srcId){
+  const esc=escHtml;
+  const subMap={hafez:'غزل حافظ از دیوان قزوینی-غنی • مطلع غزل بعدی = شاهد فال',
+    moulavi:(srcId==='shams'?'دیوان شمس — غزلیات (فروزانفر)':'مثنوی معنوی (نیکلسون) — هزلیات صریح حذف می‌شود'),
+    saadi:(srcId==='golestan'?'گلستان سعدی — حکایت‌ها همراه پند پایانی':'غزلیات سعدی (یوسفی/فروغی)'),
+    khayyam:'رباعیات (فروغی-غنی) • بستهٔ سه‌گانه: پاسخ اصلی + بسط فضا + شاهد فال',
+    hashtkhan:'سفرهٔ هشت‌خوان از چهار قلهٔ شعر فارسی — متن اشعار از گنجور'};
+  return '<div class="poem-mast"><div class="pm-brand">☯ F A T E ☯</div><div class="pm-title">'+esc(spread.nameFa||spread.name)+'</div>'
+    + '<div class="pm-sub">'+esc(subMap[spread.poem.key]||'')+'</div><div class="pm-rule"></div></div>';
+}
+function poemUnitHtml(u, idx){
+  const esc=escHtml;
+  const noHtml = u.role
+    ? '<div class="poem-no"><b>'+faNum(idx+1)+'</b><span>خوان</span></div>'
+    : '<div class="poem-no"><b>'+faNum(u.n)+'</b><span>شماره</span></div>';
+  return '<div class="poem-unit-head">'+noHtml
+    + '<div class="poem-ut">'+(u.role? '<div class="poem-role">'+esc(u.role)+'</div>':'')
+    + '<div class="poem-src">'+esc(u.book)+'</div><div class="poem-title">'+esc(u.title)+'</div></div>'
+    + '<a class="poem-link" href="'+esc(POEM_WEB+(u.url||''))+'" target="_blank" rel="noopener">گنجور ↗</a></div>'
+    + '<div class="poem-body" id="poemBody'+idx+'"></div>';
+}
+/* برای غزلیات شمس که بلندند (>۱۵ بیت): فقط ۷ بیت آغاز + ۳ بیت پایان با جداکنندهٔ «…» نمایش داده می‌شود */
+function poemDisplayBlocks(u){
+  const blocks=(u && u.blocks)||[];
+  if(!u || u.cat!==99) return blocks;                    // فقط دیوان شمس
+  const couplets=blocks.filter(b=>b.t==='c');
+  if(couplets.length<=15) return blocks;
+  const keepHead=7, keepTail=3, lastIdx=couplets.length-keepTail;
+  const out=[]; let ci=0;
+  blocks.forEach(b=>{
+    if(b.t!=='c') return;                                // شمس نثری ندارد؛ امن
+    ci++;
+    if(ci===keepHead+1) out.push({t:'gap'});
+    if(ci<=keepHead || ci>lastIdx) out.push(b);
+  });
+  return out;
+}
+function poemBlocksHtml(blocks){
+  const esc=escHtml; let h='';
+  blocks.forEach(b=>{
+    if(b.t==='c') h+='<div class="couplet"><span class="m1">'+esc(b.a)+'</span><span class="m2">'+esc(b.b)+'</span></div>';
+    else if(b.t==='gap') h+='<div class="couplet-gap">…</div>';
+    else h+='<p class="proses">'+esc(b.a)+'</p>';
+  });
+  return h;
+}
+async function renderPoetryUnits(spread, units, meta){
+  setResultsTheme('poem,'+({moulavi:'moulavi'}[spread.id]||spread.id));
+  const key=spread.poem.key;
+  resultsDiv.innerHTML='';
+  const wrap=document.createElement('div'); wrap.className='poem-wrap';
+  wrap.innerHTML=poemMastHtml(spread, meta.restore? (lastData&&lastData.poemSrc) : poemSrcId(spread));
+  // بخش‌های هر واحد + بارگذاری موازی اشعار
+  const prog=[];
+  units.forEach((u,i)=>{ const sec=document.createElement('section'); sec.className='poem-unit'; sec.id='poemUnit'+i; wrap.appendChild(sec); });
+  const foot=document.createElement('div'); foot.className='poem-foot';
+  foot.innerHTML='📜 متن اشعار از <b>گنجور</b> (ganjoor.net) — تصحیح‌ها: قزوینی-غنی • فروغی-غنی • یوسفی/فروغی • نیکلسون • فروزانفر<br>'
+    + 'منبع رندوم: '+escHtml(histSourceFa(meta.source))+(meta.collisions? ' • هزل دور ریخته‌شده: '+faNum(meta.collisions) : '')
+    + ' &nbsp;✦&nbsp; <b>نیت تو را خودت می‌دانی</b>';
+  wrap.appendChild(foot);
+  resultsDiv.appendChild(wrap);
+  const fetches=units.map(async (u,i)=>{
+    const sec=document.getElementById('poemUnit'+i);
+    try{
+      const parsed=await fetchPoemForUnit(u);
+      u.blocks=parsed.blocks; u.url=parsed.url; u.fullTitle=parsed.fullTitle;
+      if(u.poet==='مولانا' && /بخش/.test(u.title) && parsed.title) u.title=parsed.title; // تیتر واقعیِ بخشِ مثنوی
+      if(u.shahadNext){
+        try{
+          const sp=await fetchPoemForUnit({cat:24, idx:u.shahadNext});
+          u.shahadBlocks=sp.blocks.filter(b=>b.t==='c').slice(0,3);
+          u.shahadTitle=sp.title;
+        }catch(e2){ u.shahadBlocks=null; u.shahadErr=true; }
+      }
+      let bodyHtml=poemBlocksHtml(poemDisplayBlocks(u));
+      if(u.shahadNext){
+        bodyHtml+='<div class="poem-shahad"><div class="ps-t">شاهد فال — مطلع/سه بیت نخستِ غزلِ بعدی (غزل شمارهٔ '+faNum(u.shahadNext)+')</div>'
+          + (u.shahadBlocks? poemBlocksHtml(u.shahadBlocks.map(b=>({t:'c',a:b.a,b:b.b}))) : '<div class="poem-err">شاهد فال از گنجور خوانده نشد — اتصال را چک کن و دوباره تلاش کن.<button type="button" class="poem-retry" data-i="'+i+'">تلاش دوباره</button></div>')
+          + '</div>';
+      }
+      sec.innerHTML=poemUnitHtml(u,i);
+      const body=sec.querySelector('#poemBody'+i);
+      body.innerHTML=bodyHtml;
+      prog[i]={ok:true};
+    }catch(err){
+      sec.innerHTML=poemUnitHtml(Object.assign({},u,{url:POEM_WEB+(u.url||'')}),i);
+      const body=sec.querySelector('#poemBody'+i);
+      body.innerHTML='<div class="poem-err">⚠️ '+escHtml((err&&err.message)||String(err))+'<br><button type="button" class="poem-retry" data-i="'+i+'">تلاش دوباره برای این بخش</button></div>';
+      prog[i]={ok:false, err:err};
+    }
+  });
+  await Promise.all(fetches);
+  // دکمه‌های تلاش دوباره
+  wrap.querySelectorAll('.poem-retry').forEach(b=>b.addEventListener('click', async ()=>{
+    const i=+b.getAttribute('data-i'); const sec=document.getElementById('poemUnit'+i);
+    const u=units[i];
+    try{
+      const parsed=await fetchPoemForUnit(u);
+      u.blocks=parsed.blocks; u.url=parsed.url; if(u.poet==='مولانا' && /بخش/.test(u.title) && parsed.title) u.title=parsed.title;
+      if(u.shahadNext){ try{ const sp=await fetchPoemForUnit({cat:24, idx:u.shahadNext}); u.shahadBlocks=sp.blocks.filter(x=>x.t==='c').slice(0,3); }catch(e2){ u.shahadBlocks=null; } }
+      let bodyHtml=poemBlocksHtml(poemDisplayBlocks(u));
+      if(u.shahadNext){ bodyHtml+='<div class="poem-shahad"><div class="ps-t">شاهد فال — مطلع/سه بیت نخستِ غزلِ بعدی (غزل شمارهٔ '+faNum(u.shahadNext)+')</div>'+(u.shahadBlocks? poemBlocksHtml(u.shahadBlocks) : '<div class="poem-err">شاهد فال خوانده نشد.</div>')+'</div>'; }
+      sec.innerHTML=poemUnitHtml(u,i);
+      sec.querySelector('#poemBody'+i).innerHTML=bodyHtml;
+      const nb=sec.querySelector('.poem-retry'); if(nb) nb.remove();
+      // بازسازی lastResult.poemUnits
+      if(lastResult && lastResult.poemUnits && lastResult.poemUnits[i]){ lastResult.poemUnits[i]=Object.assign(lastResult.poemUnits[i], u); }
+    }catch(err){ toast('باز هم نشد: '+((err&&err.message)||err),'bad'); }
+  }));
+  // جمع‌بندی متنی (کپی / تاریخچه / خروجی‌ها)
+  const esc=escHtml;
+  const flat=[];
+  units.forEach((u,i)=>{
+    flat.push('— '+(u.role? u.role+' • ':'')+u.book+' • '+u.title+' —');
+    poemDisplayBlocks(u).forEach(b=>{ flat.push(b.t==='c'? (b.a+'  |  '+b.b) : (b.t==='gap'? '        ⋮' : b.a)); });
+    if(u.shahadBlocks && u.shahadBlocks.length){ flat.push('   ↳ شاهد فال (غزل شمارهٔ '+faNum(u.shahadNext)+'):'); u.shahadBlocks.forEach(b=>flat.push('     '+b.a+'  |  '+b.b)); }
+    flat.push('');
+  });
+  const failed=prog.filter(p=>!p.ok).length;
+  lastResult={
+    spread:{id:spread.id, name:spreadLabel(spread), nameFa:spread.name, cards:units.length},
+    deck:'poem', requested:units.length,
+    positions:units.map(u=>u.role||u.title),
+    numbers:units.length && lastData? lastData.numbers.slice() : [],
+    cards:[],
+    attempts:meta.attempts, collisions:meta.collisions||0, apiCalls:meta.apiCalls||0,
+    source:meta.source, timestamp:meta.ts||new Date().toISOString(),
+    drawMethod:'تفأل عددی روی گنجور (ganjoor.net)',
+    formattedLines:flat,
+    extraLines:['📜 متن اشعار از گنجور (ganjoor.net)'+(spread.poem.key==='hafez'||spread.poem.key==='hashtkhan'?' • شاهد فال = مطلع یا سه بیت نخست غزل بعدی':'')+((spread.poem.key==='moulavi'||spread.poem.key==='hashtkhan')?' • هزلیات صریح مثنوی همیشه حذف می‌شود':''),
+      'منبع رندوم: '+histSourceFa(meta.source)+(meta.collisions? ' • '+faNum(meta.collisions)+' عدد هزل دور ریخته شد':'')],
+    poemSnap:flat.join('\n'),
+    poemUnits:units
+  };
+  statsDiv.style.display='grid';
+  sCount.textContent=units.length; sAttempts.textContent=meta.attempts; sColl.textContent=meta.collisions||0; sApi.textContent=meta.apiCalls>0?meta.apiCalls:'-';
+  const cL=document.getElementById('sCountLbl'); if(cL) cL.textContent='شعر / بخش';
+  const aL=document.getElementById('sAttemptsLbl'); if(aL) aL.textContent='کشش';
+  if(failed>0) toast('⚠️ '+faNum(failed)+' بخش از گنجور خوانده نشد — همان‌ها را با «تلاش دوباره» درست کن','bad');
+  return failed;
+}
+/* بازیابی تفأل از تاریخچه — با همان اعداد ذخیره‌شده؛ در آفلاین، متن ذخیره‌شده نمایش داده می‌شود */
+async function restorePoetry(spread, e){
+  if(!navigator.onLine && e.poemSnap){ showPoetrySnap(spread, e); return; }
+  const numbers=(e.data && Array.isArray(e.data.numbers))? e.data.numbers.slice() : [];
+  if(!numbers.length) throw new Error('اعداد ذخیره‌شده در این رکورد نیست');
+  const srcId=(e.data && e.data.poemSrc) || poemSrcId(spread);
+  lastData=JSON.parse(JSON.stringify(e.data));
+  const units=poemUnitsFor(spread.poem.key, srcId, numbers);
+  const failed=await renderPoetryUnits(spread, units, {source:(lastData&&lastData.source)||'local-secure', apiCalls:(lastData&&lastData.apiCalls)||0, attempts:(lastData&&lastData.attempts)||numbers.length, collisions:(lastData&&lastData.collisions)||0, ts:new Date(e.ts).toISOString(), restore:true});
+  if(failed && failed===units.length && e.poemSnap){ showPoetrySnap(spread, e); return; }
+  historyOverlay.classList.remove('show');
+  showStatus('📜 تفأل «'+spread.name+'» از تاریخچه بازیابی شد — '+histFmt(e.ts, histCal).date+'.');
+  resultsDiv.scrollIntoView({behavior:'smooth', block:'start'});
+}
+function showPoetrySnap(spread, e){
+  setResultsTheme('poem'); resultsDiv.innerHTML='';
+  const wrap=document.createElement('div'); wrap.className='poem-wrap';
+  wrap.innerHTML=poemMastHtml(spread, (e.data&&e.data.poemSrc)||poemSrcId(spread))
+    + '<div class="poem-unit"><div class="poem-body"><div class="poem-err" style="border-color:rgba(251,191,36,.45);background:rgba(251,191,36,.08);color:#fde68a">آفلاین یا گنجور در دسترس نبود — متن ذخیره‌شدهٔ تاریخچه نمایش داده می‌شود:</div><pre class="poem-snap">'+escHtml(e.poemSnap)+'</pre></div></div>'
+    + '<div class="poem-foot">📜 متن ذخیره‌شده از تاریخچه • بازکردن مجدد با اینترنت، متن را تازه می‌خواند</div>';
+  resultsDiv.appendChild(wrap);
+  historyOverlay.classList.remove('show');
+  resultsDiv.scrollIntoView({behavior:'smooth', block:'start'});
+}
 async function runEngine(spread, src){
   const engine=spread.engine;
   const btnTxt={iching:'⏳ در حال ریختن سکه‌ها...', mo:'⏳ در حال پرتاب تاس...', litho:'⏳ در حال پرتاب سنگ‌ها روی پارچه...', runes:'⏳ در حال کشیدن رونزها از کیسه...'};
@@ -2959,6 +3422,8 @@ async function runEngine(spread, src){
 }
 function defaultBtnLabel(){
   const e=(typeof activeSpread!=='undefined' && activeSpread)? activeSpread.engine : null;
+  const ps=(typeof activeSpread!=='undefined' && activeSpread && activeSpread.poem)? activeSpread.poem.key : null;
+  if(ps) return ({hafez:'📔 تفأل حافظ را بزن',moulavi:'📖 تفأل مولانا را بزن',saadi:'🌷 تفأل سعدی را بزن',khayyam:'🍷 تفأل خیام را بزن',hashtkhan:'🍽️ خوان سخن را بچین'})[ps]||'✿ تفأل بزن';
   return e==='iching'? '☯️ سکه‌ها رو بریز' : e==='mo'? '🎲 تاس رو پرتاب کن' : e==='litho'? '🪨 سنگ‌ها رو روی پارچه بریز' : e==='runes'? '🌳 رونزها رو از کیسه بکش' : '🔮 کارت‌ها رو بکش';
 }
 
@@ -3020,6 +3485,34 @@ function layoutFor(spread, requested){
   return {positions, rows:spread.rows};
 }
 
+
+/* ===== v1.7.0: هندسهٔ جایگاه‌های کادر طلایی — تنها منبع مشترکِ دید نتایج / PNG / HTML ===== */
+const SLOT_CARD_AR = 400/688;          // عرض/ارتفاع کارت (تصویر RWS)
+const SLOT_GAP = 0.16, SLOT_PAD = 0.10, SLOT_LAB = 0.30;
+function slotLayout(rows){
+  const bandList = (rows||[]).filter(r=>r && (r.pos ? r.pos.length : (r.cols||0)));
+  if(!bandList.length) return null;
+  const maxCols = Math.max.apply(null, bandList.map(r=> (r.pos? r.pos.length : r.cols)));
+  const anyLabel = bandList.some(r=>r && r.label);
+  const cw=1, ch=1/SLOT_CARD_AR;
+  const labH = anyLabel ? SLOT_LAB : 0.06;
+  const unitsW = maxCols*cw + (maxCols-1)*SLOT_GAP + 2*SLOT_PAD;
+  let unitsH = 2*SLOT_PAD;
+  bandList.forEach(r=>{ unitsH += labH + ch + SLOT_GAP*0.55; });
+  unitsH -= SLOT_GAP*0.55;
+  const slots=[]; const labels=[]; let y=SLOT_PAD;
+  bandList.forEach(r=>{
+    const cols=(r.pos? r.pos.length : r.cols);
+    const bandW=cols*cw+(cols-1)*SLOT_GAP;
+    const x0=(unitsW-bandW)/2;
+    labels.push({x:x0, y:y, w:bandW, h:labH, text:r.label||null});
+    y+=labH;
+    let x=x0;
+    for(let c=0;c<cols;c++){ slots.push({x:x/unitsW*100, y:y/unitsH*100, w:cw/unitsW*100, h:ch/unitsH*100}); x+=cw+SLOT_GAP; }
+    y+=ch+SLOT_GAP*0.55;
+  });
+  return {aspect:unitsW/unitsH, unitsW:unitsW, unitsH:unitsH, slots:slots, labels:labels, bandLabels:anyLabel};
+}
 // ---- کارت معرفی چیدمان ----
 const SRC_DESC = {
   local:  '🔐 <b>روش رندوم — آفلاین:</b> اعداد از crypto.getRandomValues می‌آیند؛ مولد رندوم رمزنگارانه‌ای که مرورگر مستقیماً از هستهٔ سیستم‌عامل می‌گیرد و آنتروپی‌اش از منابع فیزیکی خود دستگاه (زمان‌بندی وقفه‌ها، نویز سخت‌افزار و…) جمع می‌شود — همان استانداردی که برای تولید کلیدهای رمزنگاری به کار می‌رود و قابل پیش‌بینی نیست. کاملاً بدون اینترنت کار می‌کند و نمونه‌های خارج از بازه دور ریخته می‌شوند تا هیچ کارتی شانس بیشتری از بقیه نداشته باشد.',
@@ -3033,6 +3526,15 @@ function renderSpreadInfo(){
   const list=positions.filter(p=>p);   // در حالت آزاد جایگاهی وجود ندارد
   const chips = list.length?
     list.map((p,i)=>'<span class="chip" title="'+(p.t+(p.h? ' — '+p.h : ''))+'"><i>'+(i+1)+'</i>'+p.t+'</span>').join('') : '';
+  let poemLine='';
+  if(s.poem){
+    if(s.poem.sources && s.poem.sources.length>1){
+      const cur=poemSrcId(s); const lab=(s.poem.sources.find(x=>x.id===cur)||s.poem.sources[0]).label;
+      poemLine='<div class="si-why">📖 منبع فعلی: <b style="color:#fde68a">'+escHtml(lab)+'</b> — <button class="si-edit" id="poemSrcBtn">🔄 تغییر منبع</button></div>';
+    }else if(s.sourceNote){
+      poemLine='<div class="si-why">'+escHtml(s.sourceNote)+'</div>';
+    }
+  }
   let gtLine='';
   if(s.gt && gtConfig){
     const sg=lenorByNum(gtConfig.sig);
@@ -3042,7 +3544,7 @@ function renderSpreadInfo(){
   spreadInfo.innerHTML=`
     <div class="si-head">
       <span class="si-name">${spreadLabel(s)}</span>
-      ${s.engine? '<span class="si-count">'+s.engineTag+'</span>' : '<span class="si-count">'+cards+' کارت</span>'}
+      ${s.poem? '<span class="si-count">✿ '+poemUnitCountFa(s.poem.key)+'</span>' : (s.engine? '<span class="si-count">'+s.engineTag+'</span>' : '<span class="si-count">'+cards+' کارت</span>')}
       ${s.deck==='lenormand'? '<span class="si-count">🃏 دستهٔ لنورماند (۳۶ کارت)</span>':''}
       ${s.notRecommended? '<span class="si-nr">⛔ NOT RECOMMENDED</span>':''}
       ${s.custom? '<button class="si-edit" id="editTitles">✏️ ویرایش تیترها</button>':''}
@@ -3053,6 +3555,7 @@ function renderSpreadInfo(){
     ${s.intent? '<div class="si-intent">🎯 <b>نیت کردن:</b> '+s.intent+'</div>' : ''}
     ${s.timeNote? '<div class="si-time">🕒 <b>زمان‌بندی:</b> '+s.timeNote+' <span class="si-now o" id="siNow">اکنون…</span></div>' : ''}
     ${gtLine}
+    ${poemLine}
     ${chips? '<div class="si-pos">'+chips+'</div>':''}
     <div class="si-src">${SRC_DESC[sourceSel.value]||''}</div>
   `;
@@ -3061,6 +3564,8 @@ function renderSpreadInfo(){
   if(eb) eb.addEventListener('click', ()=>openTitleModal());
   const gb=document.getElementById('editGt');
   if(gb) gb.addEventListener('click', ()=>openGtModal());
+  const pb=document.getElementById('poemSrcBtn');
+  if(pb) pb.addEventListener('click', ()=>openPoemSrcModal());
 }
 
 // ---- انتخاب چیدمان ----
@@ -3090,6 +3595,8 @@ function applySpread(id, opts){
     input.value=s.cards;
     input.readOnly=true; input.classList.add('locked');
     input.title='تعداد کارت را چیدمان تعیین می‌کند';
+  }else if(s.poem){
+    input.readOnly=true; input.classList.add('locked'); input.title='تعداد شعر/بخش را منبع و چیدمان تعیین می‌کنند';
   }else{
     input.readOnly=false; input.classList.remove('locked'); input.title='';
     input.value=lastFreeCount||10;
@@ -3205,6 +3712,30 @@ function cancelGt(){
 document.getElementById('gOk').addEventListener('click', confirmGt);
 document.getElementById('gClose').addEventListener('click', cancelGt);
 gtOverlay.addEventListener('click', e=>{ if(e.target===gtOverlay) cancelGt(); });
+
+// ---- انتخاب منبع شعر (تفأل شاعرانه) ----
+const poemSrcOverlay=document.getElementById('poemSrcOverlay');
+let poemSrcTarget=null;
+function openPoemSrcModal(){
+  poemSrcTarget=activeSpread;
+  const s=poemSrcTarget; if(!s||!s.poem||!s.poem.sources) return;
+  const cur=poemSrcId(s);
+  document.getElementById('poemSrcOpts').innerHTML=s.poem.sources.map(o=>'<div class="qopt'+(o.id===cur?' sel':'')+'" data-v="'+escHtml(o.id)+'"><b>'+escHtml(o.label)+'</b><small>'+escHtml(o.desc||'')+'</small></div>').join('');
+  document.getElementById('poemSrcOpts').querySelectorAll('.qopt').forEach(el=>el.addEventListener('click', ()=>{
+    document.getElementById('poemSrcOpts').querySelectorAll('.qopt').forEach(x=>x.classList.remove('sel')); el.classList.add('sel');
+  }));
+  poemSrcOverlay.classList.add('show');
+}
+document.getElementById('poemSrcOk').addEventListener('click', ()=>{
+  const sel=document.querySelector('#poemSrcOpts .qopt.sel');
+  if(!sel){ toast('اول یک منبع را انتخاب کن','bad'); return; }
+  if(poemSrcTarget && poemSrcTarget.poem){ poemSrcChoice[poemSrcTarget.id]=sel.getAttribute('data-v'); try{ localStorage.setItem('fatePoemSrc', JSON.stringify(poemSrcChoice)); }catch(e){} }
+  poemSrcOverlay.classList.remove('show');
+  renderSpreadInfo();
+  toast('✅ منبع شعر عوض شد','good');
+});
+document.getElementById('poemSrcClose').addEventListener('click', ()=>poemSrcOverlay.classList.remove('show'));
+poemSrcOverlay.addEventListener('click', e=>{ if(e.target===poemSrcOverlay) poemSrcOverlay.classList.remove('show'); });
 
 // ===================== نمایش نتیجه =====================
 function formatLine(i, card, posTitle, tag, oriTxt){
@@ -3371,6 +3902,7 @@ function render(data, requested, keepStats){
   CUR_DECK = (spread.deck==='lenormand') ? 'lenormand' : 'tarot';
   setResultsTheme(spread.gt ? 'gt' : (({dhyani:'dhyani',valleys:'valleys',samsara:'samsara',loshu:'loshu'})[spread.id]||'tarot'));
   resultsDiv.innerHTML='';
+  resultsDiv.classList.remove('slotmode');
   let idx=0;
   const cells=[];
   // چیدمان‌های متراکم: همهٔ ردیف‌ها داخل یک کانتینر اسکرول مشترک تا ساختار ۴×۹ در موبایل نشکند
@@ -3380,22 +3912,58 @@ function render(data, requested, keepStats){
     host.className='gscroll'+(spread.ltr? ' ltr':'');
     resultsDiv.appendChild(host);
   }
-  rows.forEach(r=>{
-    const count = r.pos? r.pos.length : requested;
-    const wrap=document.createElement('div'); wrap.className='group';
-    if(r.label){ const l=document.createElement('div'); l.className='glabel'; l.textContent=r.label; wrap.appendChild(l); }
-    const grid=document.createElement('div'); grid.className='ggrid';
-    if(spread.dense) grid.classList.add('dense');
-    if(spread.ltr) grid.classList.add('ltr');     // تابلوی بزرگ مثل میز واقعی از چپ به راست چیده می‌شود
-    if(r.cols) grid.style.setProperty('--cols', r.cols);
-    for(let k=0;k<count && idx<cards.length;k++){
-      const el=cardEl(idx, data.numbers[idx], cards[idx], r.pos? r.pos[k] : null, data.source, deck.length, tmeta? tmeta.orient[idx] : null);
-      cells.push(el);
-      grid.appendChild(el);
-      idx++;
-    }
-    wrap.appendChild(grid); host.appendChild(wrap);
-  });
+  const slotGeom = slotLayout(rows);
+  if(slotGeom){
+    resultsDiv.classList.add('slotmode');
+    const wrap=document.createElement('div');
+    wrap.className='slotstage-wrap'+(spread.dense? ' dense-stage-scroll':'');
+    const stage=document.createElement('div');
+    stage.className='slotstage'+(spread.ltr? ' ltr':'');
+    stage.style.setProperty('--slot-aspect', slotGeom.aspect.toFixed(4));
+    stage.style.aspectRatio = slotGeom.aspect.toFixed(4);
+    stage.style.setProperty('--slot-hmax', (slotGeom.unitsH < 3 ? '520px' : '76vh'));
+    // برچسب ردیف‌ها
+    slotGeom.labels.forEach(L=>{
+      if(!L.text) return;
+      const lab=document.createElement('div'); lab.className='slotband-label'; lab.textContent=L.text;
+      lab.style.left=(L.x/slotGeom.unitsW*100)+'%'; lab.style.top=(L.y/slotGeom.unitsH*100)+'%'; lab.style.width=(L.w/slotGeom.unitsW*100)+'%'; lab.style.height=(L.h/slotGeom.unitsH*100)+'%';
+      stage.appendChild(lab);
+    });
+    // جایگاه‌ها به‌ترتیب کشیدن
+    slotGeom.slots.forEach((S,si)=>{
+      const slot=document.createElement('div'); slot.className='slot';
+      slot.style.left=S.x+'%'; slot.style.top=S.y+'%'; slot.style.width=S.w+'%'; slot.style.height=S.h+'%';
+      const fr=document.createElement('div'); fr.className='slot-frame'; slot.appendChild(fr);
+      const p=(rows.reduce((acc,r)=>acc.concat(r.pos||[]),[]))[si]||null;
+      if(p && p.t){ const pp=document.createElement('div'); pp.className='slot-pos'; pp.textContent=(si+1)+'. '+p.t; pp.title=p.t+(p.h? ' — '+p.h:''); slot.appendChild(pp); }
+      const k=si; // ترتیب کشیدن = si
+      if(k<cards.length){
+        const el=cardEl(idx, data.numbers[idx], cards[idx], p, data.source, deck.length, tmeta? tmeta.orient[idx] : null);
+        idx++;
+        slot.appendChild(el);
+        cells.push(el);
+      }
+      stage.appendChild(slot);
+    });
+    wrap.appendChild(stage); host.appendChild(wrap);
+  }else{
+    rows.forEach(r=>{
+      const count = r.pos? r.pos.length : requested;
+      const wrap=document.createElement('div'); wrap.className='group';
+      if(r.label){ const l=document.createElement('div'); l.className='glabel'; l.textContent=r.label; wrap.appendChild(l); }
+      const grid=document.createElement('div'); grid.className='ggrid';
+      if(spread.dense) grid.classList.add('dense');
+      if(spread.ltr) grid.classList.add('ltr');
+      if(r.cols) grid.style.setProperty('--cols', r.cols);
+      for(let k=0;k<count && idx<cards.length;k++){
+        const el=cardEl(idx, data.numbers[idx], cards[idx], r.pos? r.pos[k] : null, data.source, deck.length, tmeta? tmeta.orient[idx] : null);
+        cells.push(el);
+        grid.appendChild(el);
+        idx++;
+      }
+      wrap.appendChild(grid); host.appendChild(wrap);
+    });
+  }
 
   // کارت‌های حاشیهٔ فال — خارج از چیدمان
   const xItems=[];
@@ -3415,6 +3983,8 @@ function render(data, requested, keepStats){
   statsDiv.style.display='grid';
   sCount.textContent=requested;
   sAttempts.textContent=data.attempts;
+  const cL0=document.getElementById('sCountLbl'); if(cL0) cL0.textContent='کارت یکتا';
+  const aL0=document.getElementById('sAttemptsLbl'); if(aL0) aL0.textContent='کل چرخش';
   sColl.textContent=data.collisions;
   sApi.textContent=data.apiCalls>0? data.apiCalls : '-';
 
@@ -3955,6 +4525,7 @@ function gtAnalysis(data, cards, cells){
 async function run(){
   hideError(); hideStatus();
   const spread=activeSpread;
+  if(spread.poem){ await runPoem(spread, sourceSel.value); return; }
   if(spread.engine){ await runEngine(spread, sourceSel.value); return; }
   const deckSize = spread.deck==='lenormand'? 36 : 78;
   let count = spread.cards || parseInt(input.value,10);
@@ -4137,7 +4708,10 @@ function csvCell(v){
 document.getElementById('dlCsv').addEventListener('click', ()=>{
   if(!lastResult){ toast('اول کارت بکش','bad'); return; }
   const head='order,position,number,en,fa,orientation,spread,source,timestamp\n';
-  const rows=lastResult.cards.map(c=>[
+  const rowsSrc = (lastResult.deck==='poem')
+    ? (lastResult.poemUnits||[]).map((u,i)=>({order:i+1, position:u.role||'', number:u.n, en:u.title||'', fa:((u.book||'')+' — '+(u.title||'')).trim(), orientation:''}))
+    : lastResult.cards;
+  const rows=rowsSrc.map(c=>[
     c.order,
     csvCell(c.position||''),
     c.number,
@@ -4221,110 +4795,174 @@ async function artDataURI(relPath){
 }
 function setResultsTheme(theme){
   const el=document.getElementById('results'); if(!el) return;
-  ['res-tarot','res-lenormand','res-gt','res-iching','res-litho','res-runes','res-mo','res-dhyani','res-valleys','res-samsara','res-loshu'].forEach(c=>el.classList.remove(c));
-  if(theme) el.classList.add('res-'+theme);
+  ['res-tarot','res-lenormand','res-gt','res-iching','res-litho','res-runes','res-mo','res-dhyani','res-valleys','res-samsara','res-loshu','res-poem','res-hafez','res-moulavi','res-saadi','res-khayyam','res-hashtkhan'].forEach(c=>el.classList.remove(c));
+  if(theme) String(theme).split(',').forEach(t=>el.classList.add('res-'+t.trim()));
 }
-/* ===== v1.5.0: خروجی تصویری فال — پوستر PNG ساخته‌شده از همان HTML فال =====
-   همه‌چیز آفلاین و سمتِ کلاینت است: تصاویر کارت‌ها fetch و data-URI می‌شوند،
-   SVG دربردارندهٔ HTML (foreignObject) به canvas رسم و PNG دانلود می‌شود. */
-async function exportReadingPNG(){
-  if(!lastResult){ toast('اول کارت بکش','bad'); return; }
+/* ===== خروجی PNG برای تفأل شاعرانه — پوستر تمام‌متنی (بدون دارایی خارجی) ===== */
+function poemArtPath(id){
+  return ({hafez:'assets/art/poem-hafez.jpg',moulavi:'assets/art/poem-molavi.jpg',saadi:'assets/art/poem-saadi.jpg',khayyam:'assets/art/poem-khayyam.jpg',hashtkhan:'assets/art/poem-hashtkhan.jpg'})[id] || null;
+}
+function poetryPosterHtml(lr,bgArt){
+  const esc=escHtml;
+  const bgStyle = bgArt
+    ? "background:radial-gradient(130% 70% at 50% -6%, rgba(51,34,78,.22) 0%, rgba(27,17,36,.58) 52%, rgba(13,8,22,.82) 100%), linear-gradient(rgba(18,12,28,.30),rgba(12,8,20,.55)), url('"+bgArt+"') center/cover no-repeat;"
+    : "background:radial-gradient(130% 70% at 50% -6%, #33224e 0%, #1b1124 52%, #0d0816 100%);";
+  const dFa=new Intl.DateTimeFormat('fa-IR',{dateStyle:'full', timeStyle:'short'}).format(new Date(lr.timestamp));
+  const units=lr.poemUnits||[];
+  const unitHtml=units.map((u,i)=>{
+    let body='';
+    poemDisplayBlocks(u).forEach((b,bi)=>{
+      if(b.t==='gap'){ body+='<div style="display:flex;align-items:center;gap:16px;margin:4px 0;color:#c4b5fd;font-size:12px;letter-spacing:6px"><span style="flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(196,181,253,.4),transparent)"></span>…<span style="flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(196,181,253,.4),transparent)"></span></div>'; return; }
+      if(b.t==='c'){
+        body+='<div style="display:flex;justify-content:space-between;gap:20px;padding:3px 3px;border-radius:5px;'+(bi%2? '' : 'background:rgba(255,255,255,.028);')+'"><span style="flex:1;text-align:right;font-size:14.5px;line-height:2.05;color:#f5ecd7">'+esc(b.a)+'</span><span style="flex:1;text-align:left;font-size:14.5px;line-height:2.05;color:#f5ecd7">'+esc(b.b)+'</span></div>';
+      }else{
+        body+='<p style="font-size:13px;line-height:2.15;color:#efe6cf;margin:5px 3px;text-align:justify">'+esc(b.a)+'</p>';
+      }
+    });
+    if(u.shahadNext){
+      body+='<div style="margin:9px 2px 0;border:1px dashed rgba(196,181,253,.45);background:rgba(139,92,246,.09);border-radius:10px;padding:7px 10px"><div style="font-size:10px;color:#c4b5fd;letter-spacing:1px;margin-bottom:3px">شاهد فال — مطلع/سه بیت نخستِ غزلِ بعدی (شمارهٔ '+esc(String(u.shahadNext))+')</div>';
+      (u.shahadBlocks||[]).slice(0,3).forEach(b=>{
+        body+='<div style="display:flex;justify-content:space-between;gap:20px;padding:2px 2px"><span style="flex:1;text-align:right;font-size:12.5px;line-height:2;color:#dcd4f5">'+esc(b.a)+'</span><span style="flex:1;text-align:left;font-size:12.5px;line-height:2;color:#dcd4f5">'+esc(b.b)+'</span></div>';
+      });
+      body+='</div>';
+    }
+    const noTxt=u.role? ('خوان '+(i+1)) : ('شماره '+u.n);
+    return '<section style="background:rgba(20,14,29,.62);border:1px solid rgba(246,214,124,.38);border-radius:14px;padding:13px 16px;margin:0 0 12px;page-break-inside:avoid;box-shadow:0 10px 30px rgba(0,0,0,.35);text-shadow:0 1px 3px rgba(0,0,0,.95)">'
+      +'<div style="display:flex;align-items:center;gap:12px;border-bottom:1px dashed rgba(246,214,124,.3);padding-bottom:7px;margin-bottom:8px">'
+      +'<div style="min-width:46px;height:46px;border-radius:11px;border:1px solid rgba(246,214,124,.5);color:#ffd97a;display:flex;align-items:center;justify-content:center;background:rgba(201,162,39,.09);font-size:10px;text-align:center;line-height:1.4;padding:2px 5px">'+esc(noTxt)+'</div>'
+      +'<div style="min-width:0"><div style="font-size:10.5px;color:#c4b5fd">'+esc(u.book)+'</div>'
+      +(u.role? '<div style="font-size:9.5px;color:#ffd9ec;background:rgba(236,72,153,.18);border:1px solid rgba(236,72,153,.4);border-radius:999px;display:inline-block;padding:0 8px;margin:2px 0">'+esc(u.role)+'</div>' : '')
+      +'<div style="font-size:15px;font-weight:800;color:#fde68a;line-height:1.6">'+esc(u.title)+'</div></div>'
+      +'</div>'
+      +body
+      +'</section>';
+  }).join('');
+  return '<div xmlns="http://www.w3.org/1999/xhtml" style="width:1120px;box-sizing:border-box;padding:38px 44px 50px;direction:rtl;font-family:Tahoma,\'Noto Kufi Arabic\',\'Noto Naskh Arabic\',sans-serif;'+bgStyle+'color:#f3e9c8;text-shadow:0 1px 3px rgba(0,0,0,.85)">'
+    + '<div style="text-align:center;border-bottom:1px solid rgba(246,214,124,.3);padding-bottom:12px;margin-bottom:14px">'
+      + '<div style="font-size:12px;color:#e9c96a;letter-spacing:5px;font-weight:800">☯ F A T E ☯</div>'
+      + '<div style="font-size:29px;font-weight:900;margin-top:3px;background:linear-gradient(120deg,#fde68a,#c9a227,#fde68a);-webkit-background-clip:text;background-clip:text;color:transparent">'+esc(lr.spread.nameFa||lr.spread.name)+'</div>'
+      + '<div style="font-size:11.5px;color:#c7c2e8;margin-top:4px">'+esc(dFa)+' &#160;•&#160; منبع رندوم: '+esc(histSourceFa(lr.source))+' &#160;•&#160; '+esc(String(units.length))+' بخش</div>'
+      + '<div style="width:230px;height:2px;margin:10px auto 0;background:linear-gradient(90deg,transparent,#c9a227,transparent)"></div>'
+    + '</div>'
+    + unitHtml
+    + '<div style="text-align:center;margin-top:6px"><div style="width:150px;height:1px;margin:0 auto 6px;background:linear-gradient(90deg,transparent,#c9a227,transparent)"></div>'
+    + '<div style="font-size:10px;color:#a8978a;letter-spacing:.6px;line-height:2">متن اشعار از گنجور (ganjoor.net) &#160;✦&#160; Fate — فالِ دقیق با آنتروپیِ واقعی &#160;✦&#160; ساخته‌شده به‌شکل آفلاین</div></div>'
+  + '</div>';
+}
+async function exportPoetryPNG(){
   const btn=document.getElementById('dlPng');
   const oldTxt=btn? btn.textContent : '';
   try{
     showExportOverlay(true);
     if(btn){ btn.textContent='⏳ در حال ساخت تصویر…'; }
     const lr=lastResult;
-    // ۱) فهرست مسیرها + ریست شمارندهٔ پیشرفت (درصد واقعی)
-    const triMap={'111':'qian','000':'kun','100':'zhen','010':'kan','001':'gen','011':'xun','101':'li','110':'dui'};
-    const bgBySpread={dhyani:'assets/art/art-dhyani.jpg',valleys:'assets/art/art-valleys.jpg',samsara:'assets/art/art-samsara.jpg',loshu:'assets/art/art-loshu.jpg'};
-    const bgByDeck={'mo-36':'assets/art/mo-thangka.jpg','litho-16':'assets/art/litho-cloth.jpg','futhark-24':'assets/art/rune-yggdrasil.jpg'};
-    let bgPath = bgBySpread[lr.spread.id] || bgByDeck[lr.deck] || null;
-    let icLo=null, icUp=null;
-    if(lr.deck==='iching-64' && lr.iching && lr.iching.mainBits){
-      icLo=triMap[lr.iching.mainBits.slice(0,3)]||null; icUp=triMap[lr.iching.mainBits.slice(3)]||null;
-      if(icLo) bgPath='assets/art/trigram-'+icLo+'.jpg';
-    }
-    const pathSet={};
-    lr.cards.forEach(c=>{ if(c.img) pathSet[c.img]=1; });
-    if(bgPath) pathSet[bgPath]=1;
-    pathSet['assets/art/poster-frame.jpg']=1;
-    if(icLo) pathSet['assets/art/trigram-'+icLo+'.jpg']=1;
-    if(icUp) pathSet['assets/art/trigram-'+icUp+'.jpg']=1;
-    exportProgReset(Object.keys(pathSet).length);
-    // ۲) بارگذاری تصاویر به data-URI — per-image؛ روی file:// هم کار می‌کند
-    const imgCache={};
-    await Promise.all(lr.cards.map(async c=>{ if(c.img && !(c.img in imgCache)){ imgCache[c.img]=await artDataURI(c.img); } }));
-    const themedBg = bgPath ? await artDataURI(bgPath) : null;
-    const posterFrameURI=await artDataURI('assets/art/poster-frame.jpg');
-    let triHead='';
-    if(icLo||icUp){
-      const loU=icLo?await artDataURI('assets/art/trigram-'+icLo+'.jpg'):null;
-      const upU=icUp?await artDataURI('assets/art/trigram-'+icUp+'.jpg'):null;
-      const fig=(u,lbl)=>'<div style="display:flex;flex-direction:column;align-items:center;gap:2px"><img src="'+u+'" style="width:54px;height:92px;object-fit:cover;border-radius:6px;border:1px solid rgba(246,214,124,.65)" /><div style="font-size:8.5px;color:#fde68a">'+lbl+'</div></div>';
-      if(loU||upU) triHead='<div dir="rtl" style="display:flex;justify-content:center;gap:30px;margin-top:8px">'+(loU?fig(loU,'پایینی'):'')+(upU?fig(upU,'بالایی'):'')+'</div>';
-    }
-    exportProgPhase('build');
-    // ۲) چیدمان شبکه
-    const n=lr.cards.length;
-    const W = n>14 ? 1180 : 1080;
-    const cols = n>14 ? 3 : (n===1 ? 1 : 2);
-    const colTpl = n===1 ? 'minmax(0,690px)' : 'repeat('+cols+',1fr)';
-    const cellH = n>14 ? 168 : 176;
-    const headH = triHead ? 336 : 218, footH = 96;
-    const rows = Math.ceil(n/cols);
-    const H = headH + rows*cellH + footH + 26;
-    const esc=escHtml;
-    const dateFa=new Intl.DateTimeFormat('fa-IR',{dateStyle:'full', timeStyle:'short'}).format(new Date(lr.timestamp));
-    const oriFa=o=> o==='reversed' ? 'وارونه ▼' : (o==='crossed-horizontal' ? 'افقی ✚' : (o? 'راست ▲' : ''));
-    const cell=(c)=>{
-      const src=c.img? imgCache[c.img] : null;
-      const rev=c.orientation==='reversed';
-      const imgHtml = src
-        ? '<img src="'+src+'" alt="" style="width:92px;height:158px;object-fit:cover;border-radius:10px;border:1px solid rgba(246,214,124,.55);box-shadow:0 6px 14px rgba(0,0,0,.55);transform:rotate('+(rev?180:0)+'deg)" />'
-        : '<div style="width:92px;height:158px;border-radius:10px;border:1.5px dashed rgba(246,214,124,.5);display:flex;align-items:center;justify-content:center;color:#c9a227;font-size:30px">✦</div>';
-      return '<div dir="rtl" style="box-sizing:border-box;display:flex;align-items:center;gap:12px;background:rgba(255,244,214,.055);border:1px solid rgba(246,214,124,.28);border-radius:16px;padding:9px 10px;height:'+(cellH-14)+'px;overflow:hidden">'
-        + imgHtml
-        + '<div style="min-width:0;display:flex;flex-direction:column;gap:4px">'
-          + (c.position? '<div style="display:inline-block;max-width:100%;font-size:11px;color:#ffd9ec;background:rgba(236,72,153,.22);border:1px solid rgba(236,72,153,.4);border-radius:999px;padding:2px 10px;align-self:flex-start;line-height:1.6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(c.position)+'</div>' : '')
-          + '<div style="font-size:15.5px;font-weight:800;color:#fde68a;line-height:1.55;word-break:break-word">'+esc(c.order)+'. '+esc(c.fa)+'</div>'
-          + '<div style="font-size:11px;color:#c4b5fd;direction:ltr;text-align:right;letter-spacing:.4px">'+esc(c.en)+' &#160;·&#160; #'+esc(c.number)+'</div>'
-          + (c.orientation? '<div style="font-size:10.5px;color:'+(rev?'#fdba74':'#86efac')+'">'+esc(oriFa(c.orientation))+(c.gaze? ' &#160;👁':'')+'</div>' : '')
-        + '</div></div>';
-    };
-    let cells='';
-    lr.cards.forEach(c=>{ cells+=cell(c); });
-    // حاشیهٔ فال: سایه / پرنده / مکمل در یک خط کوچک
-    const extras=[];
-    if(lr.shadowCard) extras.push('🌑 سایه: '+lr.shadowCard.en);
-    if(lr.jumperCard) extras.push('⚡ پرنده: '+lr.jumperCard.en);
-    if(lr.clarifierCard) extras.push('🔓 مکمل: '+lr.clarifierCard.en);
-    const extrasHtml = extras.length? '<div dir="rtl" style="font-size:12px;color:#d8b4fe;text-align:center;margin-top:10px;letter-spacing:.3px">'+esc(extras.join('   •   '))+'</div>' : '';
-    const rootBg = themedBg
-      ? 'background-color:#0c0518;background-image:linear-gradient(rgba(10,6,20,.62),rgba(10,6,20,.8)),url('+themedBg+');background-size:cover;background-position:center;'
-      : (posterFrameURI
-        ? 'background-color:#160a26;background-image:url('+posterFrameURI+');background-size:100% 100%;background-repeat:no-repeat;'
-        : 'background:radial-gradient(120% 90% at 50% -10%, #3b2560 0%, #241239 34%, #160a26 68%, #0c0518 100%);');
-    const html='<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+W+'px;height:'+H+'px;box-sizing:border-box;padding:66px 62px 88px;direction:rtl;font-family:Tahoma,\'Noto Kufi Arabic\',\'Noto Naskh Arabic\',\'Noto Sans Arabic\',sans-serif;'+rootBg+'color:#f3e9c8;position:relative;overflow:hidden">'
-      + '<div dir="rtl" style="position:relative;text-align:center">'
-        + '<div style="font-size:15px;color:#e9c96a;letter-spacing:3px;font-weight:800">☯ F A T E ☯</div>'
-        + '<div style="font-size:32px;font-weight:900;margin-top:2px;background:linear-gradient(120deg,#fde68a,#c9a227,#fde68a);-webkit-background-clip:text;background-clip:text;color:transparent">'+esc(lr.spread.nameFa||lr.spread.name)+'</div>'
-        + '<div style="font-size:13px;color:#c7c2e8;margin-top:4px">'+esc(dateFa)+' &#160;•&#160; منبع: '+esc(histSourceFa(lr.source))+' &#160;•&#160; '+esc(n)+' کارت</div>'
-        + triHead
-        + '<div style="width:220px;height:2px;margin:12px auto 0;background:linear-gradient(90deg,transparent,#c9a227,transparent)"></div>'
-      + '</div>'
-      + '<div style="position:relative;display:grid;grid-template-columns:'+colTpl+';justify-content:center;gap:12px;margin-top:16px">'+cells+'</div>'
-      + extrasHtml
-      + '<div dir="rtl" style="position:absolute;bottom:14px;left:0;right:0;text-align:center">'
-        + '<div style="width:150px;height:1px;margin:0 auto 6px;background:linear-gradient(90deg,transparent,#c9a227,transparent)"></div>'
-        + '<div style="font-size:11.5px;color:#a8978a;letter-spacing:1px">Fate — فالِ دقیق با آنتروپیِ واقعی &#160;✦&#160; تاروت و لنورماند: اسکن‌های مالکیت عمومی &#160;✦&#160; ساخته‌شده به‌شکل آفلاین</div>'
-      + '</div>'
-    + '</div>';
+    exportProgReset(1);
+    const bgArt=await artDataURI(poemArtPath(lr.spread.id));
+    exportProgBump(!!bgArt); exportProgPhase('build');
+    const html=poetryPosterHtml(lr,bgArt);
+    const W=1120;
+    const meas=document.createElement('div');
+    meas.style.cssText='position:absolute;left:-99999px;top:0;width:'+W+'px;visibility:hidden;pointer-events:none';
+    meas.innerHTML=html;
+    document.body.appendChild(meas);
+    const H=Math.max(620, Math.ceil(meas.firstElementChild.offsetHeight)+2);
+    meas.remove();
     const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><foreignObject x="0" y="0" width="100%" height="100%">'+html+'</foreignObject></svg>';
     const url='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
     const img=await new Promise((res,rej)=>{ const im=new Image(); im.onload=()=>res(im); im.onerror=()=>rej(new Error('رندر پوستر شکست خورد')); im.src=url; });
-    const scale=2;
-    const canvas=document.createElement('canvas'); canvas.width=W*scale; canvas.height=H*scale;
+    const scale = H<=2500?2 : H<=5500?1.5 : H<=9000?1.15 : 1;
+    const canvas=document.createElement('canvas'); canvas.width=Math.round(W*scale); canvas.height=Math.round(H*scale);
+    const ctx=canvas.getContext('2d');
+    ctx.scale(scale,scale);
+    ctx.drawImage(img,0,0,W,H);
+    const blob=await new Promise(res=>canvas.toBlob(res,'image/png'));
+    if(!blob) throw new Error('ساخت PNG ممکن نشد');
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download=dlName('png');
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+    toast('🖼️ تصویر تفأل دانلود شد');
+  }catch(e){
+    toast('ساخت تصویر ممکن نشد: '+((e&&e.message)||e),'bad');
+  }finally{
+    showExportOverlay(false);
+    const btn2=document.getElementById('dlPng');
+    if(btn2){ btn2.textContent=oldTxt||'🖼️ خروجی تصویر (PNG)'; }
+  }
+}
+
+/* ===== v1.5.0: خروجی تصویری فال — پوستر PNG ساخته‌شده از همان HTML فال =====
+   همه‌چیز آفلاین و سمتِ کلاینت است: تصاویر کارت‌ها fetch و data-URI می‌شوند،
+   SVG دربردارندهٔ HTML (foreignObject) به canvas رسم و PNG دانلود می‌شود. */
+async function exportReadingPNG(){
+  if(!lastResult){ toast('اول کارت بکش','bad'); return; }
+  if(lastResult.deck==='poem'){ return exportPoetryPNG(); }
+  const btn=document.getElementById('dlPng');
+  const oldTxt=btn? btn.textContent : '';
+  try{
+    showExportOverlay(true);
+    if(btn){ btn.textContent='⏳ در حال ساخت تصویر…'; }
+    const lr=lastResult;
+    /* دقیقاً همان DOM نتایج را می‌سازیم (کلون) — جایگاه‌های کادر طلایی، تم شرقی، ای‌چینگ با رنگ و خطوط، همه عیناً مثل صفحه */
+    let cssText='';
+    document.querySelectorAll('style').forEach(function(st){ cssText+=st.textContent+'\n'; });
+    const pngCss='.fate-export-results .slot .cap b{font-size:11px;line-height:1.6}.fate-export-results .slot-pos{font-size:10.5px;padding:2px 10px}.fate-export-results .slotband-label{font-size:12px}.fate-export-results .order{width:22px!important;height:22px!important;font-size:10px!important}.fate-export-results .art-btn{perspective:none!important}.fate-export-results .flip-inner{transform:none!important;transform-style:flat!important;transition:none!important}.fate-export-results .face{backface-visibility:visible!important;-webkit-backface-visibility:visible!important}.fate-export-results .face.back{display:none!important}';
+    const urlRe=/url\(\s*['"]?(assets\/[^'")]+)['"]?\s*\)/g;
+    const clone0=document.getElementById('results');
+    const innerRaw0=clone0.outerHTML;
+    const allPaths=[...new Set([...cssText.matchAll(urlRe)].map(m=>m[1]).concat([...innerRaw0.matchAll(urlRe)].map(m=>m[1])).concat([...clone0.querySelectorAll('img')].map(im=>String(im.getAttribute('src')||'').replace(/^\.\//,'')).filter(x=>x.startsWith('assets/'))))];
+    exportProgReset(allPaths.length);
+    const dataMap={};
+    await Promise.all(allPaths.map(async p=>{ dataMap[p]=await artDataURI(p); }));
+    exportProgPhase('build');
+    const inlineUrls=function(t){ return t.replace(urlRe, function(m,p){ return dataMap[p] ? 'url("'+dataMap[p]+'")' : m; }); };
+    cssText=inlineUrls(cssText);
+    const clone=clone0.cloneNode(true);
+    clone.classList.add('fate-export-results');
+    clone.querySelectorAll('.art-btn.flipped').forEach(function(b){ b.classList.remove('flipped'); });   // کارت‌های برگردانده‌شده را نمی‌خواهیم در پوستر
+    clone.style.width='1180px'; clone.style.margin='0'; clone.style.maxWidth='none'; clone.style.borderRadius='16px';
+    clone.querySelectorAll('img').forEach(function(im){
+      const s=String(im.getAttribute('src')||'').replace(/^\.\//,'');
+      if(dataMap[s]) im.setAttribute('src', dataMap[s]);
+      im.removeAttribute('loading');
+    });
+    let inner=inlineUrls(clone.outerHTML);
+    /* XHTML-سلمانی‌سازی برای foreignObject: تگ‌های تهی خود-بسته شوند و & خام escape شود */
+    inner=inner.replace(/&nbsp;/g,'&#160;')
+               .replace(/&(?!#\d+;|#x[0-9a-fA-F]+;|amp;|lt;|gt;|quot;|apos;)/g,'&amp;')
+               .replace(/<(img|br|hr|input|link|meta|source|col|wbr)((?!\/?>)[^>]*?)>/gi,'<$1$2/>');
+    const dateFa=new Intl.DateTimeFormat('fa-IR',{dateStyle:'full', timeStyle:'short'}).format(new Date(lr.timestamp));
+    const n=(lr.cards||[]).length;
+    const html='<div xmlns="http://www.w3.org/1999/xhtml" data-export-root="1" style="width:1180px;box-sizing:border-box;direction:rtl;font-family:Tahoma,\'Vazir\',\'Noto Kufi Arabic\',sans-serif;background:radial-gradient(130% 80% at 50% -6%, #2b1a3e 0%, #170e26 55%, #0d0817 100%);padding:20px 22px 26px;color:#f3e9c8">'
+      + '<div style="text-align:center;border-bottom:1px solid rgba(246,214,124,.32);padding:2px 10px 12px;margin-bottom:14px">'
+        + '<div style="font-size:13px;color:#e9c96a;letter-spacing:5px;font-weight:800">☯ F A T E ☯</div>'
+        + '<div style="font-size:29px;font-weight:900;margin-top:2px;background:linear-gradient(120deg,#fde68a,#c9a227,#fde68a);-webkit-background-clip:text;background-clip:text;color:transparent">'+escHtml(lr.spread.nameFa||lr.spread.name)+'</div>'
+        + '<div style="font-size:12px;color:#c7c2e8;margin-top:3px">'+escHtml(dateFa)+' &#160;•&#160; منبع: '+escHtml(histSourceFa(lr.source))+(lr.drawMethod? ' &#160;•&#160; '+escHtml(lr.drawMethod):'')+' &#160;•&#160; '+escHtml(String(n))+' کارت</div>'
+        + '<div style="width:220px;height:2px;margin:10px auto 0;background:linear-gradient(90deg,transparent,#c9a227,transparent)"></div>'
+      + '</div>'
+      + inner
+      + '<div style="text-align:center;margin-top:10px;border-top:1px solid rgba(246,214,124,.2);padding-top:8px">'
+        + '<div style="font-size:10px;color:#a8978a;letter-spacing:.6px;line-height:2">Fate — فالِ دقیق با آنتروپیِ واقعی &#160;✦&#160; تاروت و لنورماند: اسکن‌های مالکیت عمومی &#160;✦&#160; ساخته‌شده به‌شکل آفلاین</div>'
+      + '</div>'
+    + '</div>';
+    const W=1180;
+    const meas=document.createElement('div');
+    meas.style.cssText='position:absolute;left:-99999px;top:0;width:'+W+'px;visibility:hidden;pointer-events:none';
+    meas.innerHTML='<style>'+cssText+pngCss+'</style>'+html;
+    document.body.appendChild(meas);
+    const rootEl=meas.querySelector('[data-export-root]');
+    const H=Math.max(640, Math.ceil(rootEl ? rootEl.offsetHeight : 640)+4);
+    meas.remove();
+    const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><foreignObject x="0" y="0" width="100%" height="100%">'+'<style>'+cssText+pngCss+'</style>'+html+'</foreignObject></svg>';
+    const img=await new Promise((res,rej)=>{
+      const im=new Image();
+      im.onload=()=>res(im);
+      im.onerror=()=>rej(new Error('رندر پوستر شکست خورد (طول SVG: '+svg.length+')'));
+      im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+    });
+    let scale=2; if(H*scale>16380) scale=16380/H;
+    const canvas=document.createElement('canvas'); canvas.width=Math.round(W*scale); canvas.height=Math.round(H*scale);
     const ctx=canvas.getContext('2d');
     ctx.scale(scale,scale);
     ctx.drawImage(img,0,0,W,H);
@@ -4824,7 +5462,8 @@ function recordHistory(){
       source: (lastResult && lastResult.source) || '',
       data: JSON.parse(JSON.stringify(lastData)),          // شامل کش‌های _tmeta/_lmeta/_clar — بازیابی عیناً همان فال است
       gtConfig: (spread.gt && gtConfig) ? JSON.parse(JSON.stringify(gtConfig)) : null,
-      customTitles: (spread.custom) ? customTitles.slice() : null
+      customTitles: (spread.custom) ? customTitles.slice() : null,
+      poemSnap: (lastResult && lastResult.poemSnap) ? String(lastResult.poemSnap).slice(0,150000) : null
     };
     const hist = loadHistory();
     hist.push(entry);
@@ -4875,7 +5514,7 @@ function histEntrySanitize(e){
     return cc;
   }) : [];
   const id=String(e.id||('h'+(+e.ts).toString(36)+Math.random().toString(36).slice(2,7))).slice(0,48);
-  return { id:id, ts:+e.ts, spreadId:String(e.spreadId).slice(0,64), spreadName:String(e.spreadName||'').slice(0,220), icon:String(e.icon||'🔮').slice(0,16), en:String(e.en||'').slice(0,320), group:String(e.group||'').slice(0,140), engine:e.engine? String(e.engine).slice(0,24) : null, requested:(e.requested!=null && isFinite(+e.requested))? +e.requested : null, deck:e.deck? String(e.deck).slice(0,32) : null, cards:cards, source:String(e.source||'').slice(0,64), data:data, gtConfig:(e.gtConfig && typeof e.gtConfig==='object')? e.gtConfig : null, customTitles:Array.isArray(e.customTitles)? e.customTitles.slice(0,3).map(t=>String(t||'').slice(0,200)) : null };
+  return { id:id, ts:+e.ts, spreadId:String(e.spreadId).slice(0,64), spreadName:String(e.spreadName||'').slice(0,220), icon:String(e.icon||'🔮').slice(0,16), en:String(e.en||'').slice(0,320), group:String(e.group||'').slice(0,140), engine:e.engine? String(e.engine).slice(0,24) : null, poemSnap: e.poemSnap? String(e.poemSnap).slice(0,150000) : null, requested:(e.requested!=null && isFinite(+e.requested))? +e.requested : null, deck:e.deck? String(e.deck).slice(0,32) : null, cards:cards, source:String(e.source||'').slice(0,64), data:data, gtConfig:(e.gtConfig && typeof e.gtConfig==='object')? e.gtConfig : null, customTitles:Array.isArray(e.customTitles)? e.customTitles.slice(0,3).map(t=>String(t||'').slice(0,200)) : null };
 }
 function exportHistoryBackup(){
   const entries=loadHistory();
@@ -4992,11 +5631,13 @@ function renderHistory(){
       const icon = sp ? sp.icon : (e.icon || '🔮');
       const d = histFmt(e.ts, histCal);
       const n = (e.cards && e.cards.length) ? e.cards.length : (e.requested || 0);
+      const isPoem = !!(sp && sp.poem) || /^(hafez|moulavi|saadi|khayyam|hashtkhan)$/.test(e.spreadId||'');
+      const unitWord = isPoem ? ' بخش' : ' کارت';
       return '<button type="button" class="hitem" data-id="'+e.id+'" title="این فال را دوباره در برنامه باز کن">'
         + '<span class="hitem-ic">'+icon+'</span>'
         + '<span class="hitem-mid"><span class="hitem-t">'+name+'</span>'
         + '<span class="hitem-d">'+d.date+' · ساعت '+d.time+'</span></span>'
-        + '<span class="hitem-meta">'+faNum(n)+' کارت'+(e.source ? '<small>'+histSourceFa(e.source)+'</small>' : '')+'</span>'
+        + '<span class="hitem-meta">'+faNum(n)+unitWord+(e.source ? '<small>'+histSourceFa(e.source)+'</small>' : '')+'</span>'
         + '<span class="hitem-go">↺</span>'
         + '</button>';
     }).join('');
@@ -5020,6 +5661,12 @@ function restoreHistory(id){
     if(e.spreadId==='gt' && e.gtConfig) gtConfig = JSON.parse(JSON.stringify(e.gtConfig));
     applySpread(e.spreadId, {silent:true, titlesReady:true, gtReady:true});
     lastData = JSON.parse(JSON.stringify(e.data));
+    if(sp.poem){
+      restorePoetry(sp, e).catch(err=>{
+        if(e.poemSnap) showPoetrySnap(sp, e); else showError('بازیابی این تفأل ممکن نشد: '+((err&&err.message)||err));
+      });
+      return;
+    }
     if(sp.engine){
       const engine = sp.engine;
       const comp = ENGINE_COMPUTE[engine](lastData.raw);

@@ -1,7 +1,7 @@
 /* Fate — Service Worker
    پوستهٔ برنامه هنگام نصب یک‌جا کش می‌شود تا اپ کاملاً آفلاین باز شود.
    درخواست‌های بیرونی (سرویس‌های رندوم آنلاین) هرگز کش نمی‌شوند. */
-const CACHE_VERSION = 'fate-v1.6.1';
+const CACHE_VERSION = 'fate-v1.8.0';
 const STATIC_CACHE = CACHE_VERSION + '-static';
 
 const CORE_URLS = [
@@ -34,6 +34,11 @@ const CORE_URLS = [
   './assets/art/art-valleys.jpg',
   './assets/art/art-samsara.jpg',
   './assets/art/art-loshu.jpg',
+  './assets/art/poem-hafez.jpg',
+  './assets/art/poem-molavi.jpg',
+  './assets/art/poem-saadi.jpg',
+  './assets/art/poem-khayyam.jpg',
+  './assets/art/poem-hashtkhan.jpg',
   './assets/cards/lenormand/01-rider.webp',
   './assets/cards/lenormand/02-clover.webp',
   './assets/cards/lenormand/03-ship.webp',
